@@ -1,0 +1,101 @@
+question,source,latency_ms,status_code,success,quran_count,hadith_count,total_results,answer_sources,error,query_id
+What does Islam teach about repentance?,both,76.74680100171827,200,True,5,5,10,3,,1
+Give me Hadith references about repentance.,hadith,75.59935599783785,200,True,0,5,5,3,,2
+Find Quran and Hadith references about arrogance.,both,76.02184799907263,200,True,5,5,10,3,,3
+Give me Hadith references about charity.,hadith,68.06547800078988,200,True,0,5,5,3,,4
+Give me Hadith references about anger management.,hadith,65.33289499930106,200,True,0,5,5,3,,5
+What does Islam teach about mercy?,both,73.23375600026338,200,True,5,5,10,3,,6
+Give me Hadith references about patience and hardship.,hadith,68.12566100052209,200,True,0,5,5,3,,7
+What does Islam teach about helping the poor?,both,71.18466300016735,200,True,5,5,10,3,,8
+Find Quran and Hadith references about forgiveness.,both,73.91083200127468,200,True,5,5,10,3,,9
+What does Islam teach about friendship?,both,76.01023499955772,200,True,5,5,10,3,,10
+Give me Hadith references about trustworthiness.,hadith,68.81239699941943,200,True,0,5,5,3,,11
+What does Islam teach about charity?,both,68.30567399811116,200,True,5,5,10,3,,12
+Find Quran and Hadith references about intention.,both,71.85554899842828,200,True,5,5,10,3,,13
+What does the Quran say about brotherhood?,quran,64.02744299703045,200,True,5,0,5,3,,14
+What does the Quran say about trustworthiness?,quran,62.64246800128603,200,True,5,0,5,3,,15
+Give me Hadith references about gratitude.,hadith,67.44913700094912,200,True,0,5,5,3,,16
+What does the Quran say about mercy?,quran,62.754073998803506,200,True,5,0,5,3,,17
+What does the Quran say about faith?,quran,63.85975200100802,200,True,5,0,5,3,,18
+What does the Quran say about friendship?,quran,62.17680799818481,200,True,5,0,5,3,,19
+Give me Hadith references about kindness to parents.,hadith,67.13915100044687,200,True,0,5,5,3,,20
+What does Islam teach about honesty?,both,70.56302599812625,200,True,5,5,10,3,,21
+Give me Hadith references about fasting.,hadith,67.79439599995385,200,True,0,5,5,3,,22
+What does the Quran say about justice?,quran,63.39526699957787,200,True,5,0,5,3,,23
+What does the Quran say about good character?,quran,64.00654099707026,200,True,5,0,5,3,,24
+What does the Quran say about family responsibilities?,quran,62.73282399706659,200,True,5,0,5,3,,25
+Give me Hadith references about mercy.,hadith,66.98304399833432,200,True,0,5,5,3,,26
+Find Quran and Hadith references about family responsibilities.,both,71.24514099996304,200,True,5,5,10,3,,27
+What does Islam teach about seeking knowledge?,both,73.10981299815467,200,True,5,5,10,3,,28
+Find Quran and Hadith references about generosity.,both,68.37836599879665,200,True,5,5,10,3,,29
+Give me Hadith references about justice.,hadith,67.69619899932877,200,True,0,5,5,3,,30
+What does the Quran say about charity?,quran,61.25883899949258,200,True,5,0,5,3,,31
+Find Quran and Hadith references about gratitude.,both,70.72328299909714,200,True,5,5,10,3,,32
+Find Quran and Hadith references about brotherhood.,both,70.03310700019938,200,True,5,5,10,3,,33
+Find Quran and Hadith references about humility.,both,70.3582460009784,200,True,5,5,10,3,,34
+What does Islam teach about trustworthiness?,both,68.66750599874649,200,True,5,5,10,3,,35
+What does the Quran say about gratitude?,quran,61.36953700115555,200,True,5,0,5,3,,36
+What does Islam teach about good character?,both,71.33339700158103,200,True,5,5,10,3,,37
+What does the Quran say about intention?,quran,62.429637000605,200,True,5,0,5,3,,38
+Give me Hadith references about generosity.,hadith,64.46445700203185,200,True,0,5,5,3,,39
+What does the Quran say about forgiveness?,quran,61.267576998943696,200,True,5,0,5,3,,40
+What does the Quran say about kindness to parents?,quran,63.953392000257736,200,True,5,0,5,3,,41
+Find Quran and Hadith references about fasting.,both,69.74654999794438,200,True,5,5,10,3,,42
+Find Quran and Hadith references about kindness to parents.,both,69.89154599796166,200,True,5,5,10,3,,43
+What does the Quran say about repentance?,quran,60.73979299981147,200,True,5,0,5,3,,44
+What does Islam teach about prayer?,both,72.79221499993582,200,True,5,5,10,3,,45
+What does Islam teach about anger management?,both,69.34976199772791,200,True,5,5,10,3,,46
+Give me Hadith references about humility.,hadith,64.4630889983091,200,True,0,5,5,3,,47
+What does the Quran say about humility?,quran,61.15968000085559,200,True,5,0,5,3,,48
+Find Quran and Hadith references about marriage.,both,72.03488600134733,200,True,5,5,10,3,,49
+What does Islam teach about justice?,both,67.98504999824218,200,True,5,5,10,3,,50
+Find Quran and Hadith references about good character.,both,68.2522360002622,200,True,5,5,10,3,,51
+What does Islam teach about gratitude?,both,66.85835200187284,200,True,5,5,10,3,,52
+What does Islam teach about patience and hardship?,both,69.79714200133458,200,True,5,5,10,3,,53
+Find Quran and Hadith references about mercy.,both,67.22217299829936,200,True,5,5,10,3,,54
+What does the Quran say about prayer?,quran,61.74090200147475,200,True,5,0,5,3,,55
+What does Islam teach about kindness to parents?,both,67.82057099917438,200,True,5,5,10,3,,56
+What does Islam teach about brotherhood?,both,67.95228099872475,200,True,5,5,10,3,,57
+What does the Quran say about helping the poor?,quran,61.88486199971521,200,True,5,0,5,3,,58
+What does Islam teach about fasting?,both,69.23645899951225,200,True,5,5,10,3,,59
+What does Islam teach about humility?,both,67.62537099712063,200,True,5,5,10,3,,60
+What does the Quran say about seeking knowledge?,quran,60.431148998759454,200,True,5,0,5,3,,61
+Give me Hadith references about marriage.,hadith,64.2619559985178,200,True,0,5,5,3,,62
+What does Islam teach about marriage?,both,68.57510000190814,200,True,5,5,10,3,,63
+Find Quran and Hadith references about anger management.,both,66.83831199916312,200,True,5,5,10,3,,64
+What does Islam teach about family responsibilities?,both,70.42255799751729,200,True,5,5,10,3,,65
+Find Quran and Hadith references about prayer.,both,69.59844700031681,200,True,5,5,10,3,,66
+Find Quran and Hadith references about friendship.,both,68.11511200066889,200,True,5,5,10,3,,67
+Find Quran and Hadith references about repentance.,both,68.53376300205127,200,True,5,5,10,3,,68
+What does Islam teach about arrogance?,both,68.4071120012959,200,True,5,5,10,3,,69
+What does the Quran say about fasting?,quran,60.16056400039815,200,True,5,0,5,3,,70
+What does the Quran say about patience and hardship?,quran,60.29057600244414,200,True,5,0,5,3,,71
+Find Quran and Hadith references about faith.,both,70.96348800041596,200,True,5,5,10,3,,72
+Give me Hadith references about brotherhood.,hadith,64.12765400091303,200,True,0,5,5,3,,73
+Give me Hadith references about faith.,hadith,63.395144999958575,200,True,0,5,5,3,,74
+Give me Hadith references about intention.,hadith,66.26447600137908,200,True,0,5,5,3,,75
+Give me Hadith references about arrogance.,hadith,64.575706001051,200,True,0,5,5,3,,76
+Give me Hadith references about seeking knowledge.,hadith,64.09014800010482,200,True,0,5,5,3,,77
+Find Quran and Hadith references about helping the poor.,both,69.087039999431,200,True,5,5,10,3,,78
+What does the Quran say about generosity?,quran,59.825423999427585,200,True,5,0,5,3,,79
+Give me Hadith references about friendship.,hadith,63.53878699883353,200,True,0,5,5,3,,80
+What does the Quran say about anger management?,quran,59.68750299871317,200,True,5,0,5,3,,81
+Give me Hadith references about honesty.,hadith,64.42769000204862,200,True,0,5,5,3,,82
+Find Quran and Hadith references about seeking knowledge.,both,68.4456710005179,200,True,5,5,10,3,,83
+What does the Quran say about arrogance?,quran,62.39600299886661,200,True,5,0,5,3,,84
+Give me Hadith references about good character.,hadith,63.77378799879807,200,True,0,5,5,3,,85
+What does the Quran say about marriage?,quran,60.47585100168362,200,True,5,0,5,3,,86
+What does Islam teach about intention?,both,69.11060199854546,200,True,5,5,10,3,,87
+Find Quran and Hadith references about trustworthiness.,both,69.35273999988567,200,True,5,5,10,3,,88
+Find Quran and Hadith references about charity.,both,65.49930699839024,200,True,5,5,10,3,,89
+Give me Hadith references about helping the poor.,hadith,63.19613700179616,200,True,0,5,5,3,,90
+What does Islam teach about generosity?,both,66.81168199793319,200,True,5,5,10,3,,91
+Give me Hadith references about forgiveness.,hadith,66.38073099747999,200,True,0,5,5,3,,92
+Give me Hadith references about prayer.,hadith,64.19930799893336,200,True,0,5,5,3,,93
+What does the Quran say about honesty?,quran,60.353411001415225,200,True,5,0,5,3,,94
+Find Quran and Hadith references about honesty.,both,65.82714099931763,200,True,5,5,10,3,,95
+Find Quran and Hadith references about justice.,both,67.02905199927045,200,True,5,5,10,3,,96
+What does Islam teach about faith?,both,67.53590399966924,200,True,5,5,10,3,,97
+Find Quran and Hadith references about patience and hardship.,both,68.86913199923583,200,True,5,5,10,3,,98
+What does Islam teach about forgiveness?,both,69.05254799858085,200,True,5,5,10,3,,99
+Give me Hadith references about family responsibilities.,hadith,64.67641700146487,200,True,0,5,5,3,,100

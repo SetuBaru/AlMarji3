@@ -1,0 +1,96 @@
+{
+    "configuration": {
+        "api_url": "http://127.0.0.1:8000/api/query",
+        "top_k": 5,
+        "random_seed": 42,
+        "warmup_queries": 3,
+        "measured_queries": 100,
+        "concurrency": 1
+    },
+    "overall": {
+        "mean_ms": 66.802,
+        "median_ms": 67.336,
+        "std_dev_ms": 4.015,
+        "minimum_ms": 59.688,
+        "maximum_ms": 76.747,
+        "p95_ms": 73.268,
+        "p99_ms": 76.029,
+        "total_queries": 100,
+        "successful_queries": 100,
+        "failed_queries": 0,
+        "success_rate_percent": 100.0,
+        "total_execution_seconds": 6.694,
+        "throughput_queries_per_second": 14.938,
+        "total_documents_retrieved": 750
+    },
+    "by_source": {
+        "quran": {
+            "successful_queries": 25,
+            "mean_ms": 61.801,
+            "median_ms": 61.741,
+            "std_dev_ms": 1.384,
+            "minimum_ms": 59.688,
+            "maximum_ms": 64.027,
+            "p95_ms": 63.996,
+            "p99_ms": 64.022
+        },
+        "hadith": {
+            "successful_queries": 25,
+            "mean_ms": 65.953,
+            "median_ms": 64.676,
+            "std_dev_ms": 2.661,
+            "minimum_ms": 63.196,
+            "maximum_ms": 75.599,
+            "p95_ms": 68.675,
+            "p99_ms": 73.97
+        },
+        "both": {
+            "successful_queries": 50,
+            "mean_ms": 69.726,
+            "median_ms": 69.174,
+            "std_dev_ms": 2.512,
+            "minimum_ms": 65.499,
+            "maximum_ms": 76.747,
+            "p95_ms": 75.066,
+            "p99_ms": 76.392
+        }
+    },
+    "warmup_results": [
+        {
+            "question": "What does Islam say about compassion?",
+            "source": "both",
+            "latency_ms": 906.2289309986227,
+            "status_code": 200,
+            "success": true,
+            "quran_count": 5,
+            "hadith_count": 5,
+            "total_results": 10,
+            "answer_sources": 3,
+            "error": ""
+        },
+        {
+            "question": "What does Islam say about compassion?",
+            "source": "both",
+            "latency_ms": 66.61094399896683,
+            "status_code": 200,
+            "success": true,
+            "quran_count": 5,
+            "hadith_count": 5,
+            "total_results": 10,
+            "answer_sources": 3,
+            "error": ""
+        },
+        {
+            "question": "What does Islam say about compassion?",
+            "source": "both",
+            "latency_ms": 65.39825200161431,
+            "status_code": 200,
+            "success": true,
+            "quran_count": 5,
+            "hadith_count": 5,
+            "total_results": 10,
+            "answer_sources": 3,
+            "error": ""
+        }
+    ]
+}
