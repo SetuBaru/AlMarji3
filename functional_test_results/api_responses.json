@@ -1,0 +1,1632 @@
+[
+  {
+    "test_id": "I01",
+    "request": {
+      "question": "What does the Quran say about patience and hardship?",
+      "source": "quran",
+      "top_k": 5
+    },
+    "http_status": 200,
+    "latency_ms": 1103.059,
+    "response": {
+      "answer": "### 1. Quran — Hûd (11:115)\n\nQuran\n\nSurah: Hûd\nSurah Number: 11\nAyah: 115\n\nVerse:\nAnd have patience, (O Muhammad), for lo! Allah loseth not the wages of the good.\n\nTafsir:\nAnd be patient O Muhammad (s) in enduring the harm inflicted upon you by your people or in performing prayer for indeed God does not waste the wage of those who are virtuous by patiently enduring through acts of obedience to God.\n\n---\n\n### 2. Quran — The Wind-Curved Sandhills (46:35)\n\nQuran\n\nSurah: The Wind-Curved Sandhills\nSurah Number: 46\nAyah: 35\n\nVerse:\nThen have patience (O Muhammad) even as the stout of heart among the messengers (of old) had patience, and seek not to hasten on (the doom) for them. On the day when they see that which they are promised (it will seem to them) as though they had tarried but an hour of daylight. A clear message. Shall any be destroyed save evil-living folk ?\n\nTafsir:\nSo endure with patience the harm done to you by your people just as the resolute those of constancy and power of endurance during hardships from among the messengers endured with patience before you so that you may be one of resolve like them min of mina’l-rusuli is explicative as all of them were men of resolve; but some say that this particle min is actually meant to be partitive since excluded from their number are Adam on the basis of God’s saying exalted be He And We did not find in him any constancy Q. 20115; and Jonah on the basis of His words And do not be like the One of the fish Q. 6848. And do not seek to hasten it for them for your people the sending down of the chastisement on them. Some say that he the Prophet seemed by this stage to have become exasperated because of them and desired that chastisement be sent down on them which is why he was enjoined to exercise patience and to refrain from hastening the chastisement for them — for it would befall them eventually without doubt. It shall seem for them on the day when they see what they are promised of chastisement in the Hereafter given its long duration as though they had tarried in this world by their reckoning only an hour of a day. This Qur’ān is a communication a proclamation from God to you. So shall any be destroyed that is to say none shall be destroyed upon seeing the chastisement but the immoral folk? that is to say the disbelieving folk.\n\n---\n\n### 3. Quran — The Bee (16:127)\n\nQuran\n\nSurah: The Bee\nSurah Number: 16\nAyah: 127\n\nVerse:\nEndure thou patiently (O Muhammad). Thine endurance is only by (the help of) Allah. Grieve not for them, and be not in distress because of that which they devise.\n\nTafsir:\nSo be patient and your patience is only by the help of God only by His assistance. And do not grieve for them that is for the disbelievers if they do not believe despite your eagerness that they believe nor be in distress because of that which they scheme in other words do not be concerned with their scheming for I God will make victorious over them.",
+      "answer_sources": [
+        {
+          "distance": 0.36183857917785645,
+          "metadata": {
+            "ayah": "115",
+            "surah": "11",
+            "surah_name": "Hûd",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Hûd\nSurah Number: 11\nAyah: 115\n\nVerse:\nAnd have patience, (O Muhammad), for lo! Allah loseth not the wages of the good.\n\nTafsir:\nAnd be patient O Muhammad (s) in enduring the harm inflicted upon you by your people or in performing prayer for indeed God does not waste the wage of those who are virtuous by patiently enduring through acts of obedience to God.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.38293296098709106,
+          "metadata": {
+            "ayah": "35",
+            "surah": "46",
+            "surah_name": "The Wind-Curved Sandhills",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Wind-Curved Sandhills\nSurah Number: 46\nAyah: 35\n\nVerse:\nThen have patience (O Muhammad) even as the stout of heart among the messengers (of old) had patience, and seek not to hasten on (the doom) for them. On the day when they see that which they are promised (it will seem to them) as though they had tarried but an hour of daylight. A clear message. Shall any be destroyed save evil-living folk ?\n\nTafsir:\nSo endure with patience the harm done to you by your people just as the resolute those of constancy and power of endurance during hardships from among the messengers endured with patience before you so that you may be one of resolve like them min of mina’l-rusuli is explicative as all of them were men of resolve; but some say that this particle min is actually meant to be partitive since excluded from their number are Adam on the basis of God’s saying exalted be He And We did not find in him any constancy Q. 20115; and Jonah on the basis of His words And do not be like the One of the fish Q. 6848. And do not seek to hasten it for them for your people the sending down of the chastisement on them. Some say that he the Prophet seemed by this stage to have become exasperated because of them and desired that chastisement be sent down on them which is why he was enjoined to exercise patience and to refrain from hastening the chastisement for them — for it would befall them eventually without doubt. It shall seem for them on the day when they see what they are promised of chastisement in the Hereafter given its long duration as though they had tarried in this world by their reckoning only an hour of a day. This Qur’ān is a communication a proclamation from God to you. So shall any be destroyed that is to say none shall be destroyed upon seeing the chastisement but the immoral folk? that is to say the disbelieving folk.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.3932395577430725,
+          "metadata": {
+            "ayah": "127",
+            "surah": "16",
+            "surah_name": "The Bee",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Bee\nSurah Number: 16\nAyah: 127\n\nVerse:\nEndure thou patiently (O Muhammad). Thine endurance is only by (the help of) Allah. Grieve not for them, and be not in distress because of that which they devise.\n\nTafsir:\nSo be patient and your patience is only by the help of God only by His assistance. And do not grieve for them that is for the disbelievers if they do not believe despite your eagerness that they believe nor be in distress because of that which they scheme in other words do not be concerned with their scheming for I God will make victorious over them.",
+          "type": "quran"
+        }
+      ],
+      "count": 5,
+      "engine": "retrieval_only",
+      "generation_enabled": false,
+      "hadith_count": 0,
+      "question": "What does the Quran say about patience and hardship?",
+      "quran_count": 5,
+      "retrieved": [
+        {
+          "distance": 0.36183857917785645,
+          "metadata": {
+            "ayah": "115",
+            "surah": "11",
+            "surah_name": "Hûd",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Hûd\nSurah Number: 11\nAyah: 115\n\nVerse:\nAnd have patience, (O Muhammad), for lo! Allah loseth not the wages of the good.\n\nTafsir:\nAnd be patient O Muhammad (s) in enduring the harm inflicted upon you by your people or in performing prayer for indeed God does not waste the wage of those who are virtuous by patiently enduring through acts of obedience to God.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.38293296098709106,
+          "metadata": {
+            "ayah": "35",
+            "surah": "46",
+            "surah_name": "The Wind-Curved Sandhills",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Wind-Curved Sandhills\nSurah Number: 46\nAyah: 35\n\nVerse:\nThen have patience (O Muhammad) even as the stout of heart among the messengers (of old) had patience, and seek not to hasten on (the doom) for them. On the day when they see that which they are promised (it will seem to them) as though they had tarried but an hour of daylight. A clear message. Shall any be destroyed save evil-living folk ?\n\nTafsir:\nSo endure with patience the harm done to you by your people just as the resolute those of constancy and power of endurance during hardships from among the messengers endured with patience before you so that you may be one of resolve like them min of mina’l-rusuli is explicative as all of them were men of resolve; but some say that this particle min is actually meant to be partitive since excluded from their number are Adam on the basis of God’s saying exalted be He And We did not find in him any constancy Q. 20115; and Jonah on the basis of His words And do not be like the One of the fish Q. 6848. And do not seek to hasten it for them for your people the sending down of the chastisement on them. Some say that he the Prophet seemed by this stage to have become exasperated because of them and desired that chastisement be sent down on them which is why he was enjoined to exercise patience and to refrain from hastening the chastisement for them — for it would befall them eventually without doubt. It shall seem for them on the day when they see what they are promised of chastisement in the Hereafter given its long duration as though they had tarried in this world by their reckoning only an hour of a day. This Qur’ān is a communication a proclamation from God to you. So shall any be destroyed that is to say none shall be destroyed upon seeing the chastisement but the immoral folk? that is to say the disbelieving folk.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.3932395577430725,
+          "metadata": {
+            "ayah": "127",
+            "surah": "16",
+            "surah_name": "The Bee",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Bee\nSurah Number: 16\nAyah: 127\n\nVerse:\nEndure thou patiently (O Muhammad). Thine endurance is only by (the help of) Allah. Grieve not for them, and be not in distress because of that which they devise.\n\nTafsir:\nSo be patient and your patience is only by the help of God only by His assistance. And do not grieve for them that is for the disbelievers if they do not believe despite your eagerness that they believe nor be in distress because of that which they scheme in other words do not be concerned with their scheming for I God will make victorious over them.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.4269126355648041,
+          "metadata": {
+            "ayah": "5",
+            "surah": "70",
+            "surah_name": "The Ascending Stairways",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Ascending Stairways\nSurah Number: 70\nAyah: 5\n\nVerse:\nBut be patient (O Muhammad) with a patience fair to see.\n\nTafsir:\nSo be patient — this was revealed before he the Prophet was commanded to fight — with a graceful patience that is one in which there is no anguish.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.4271751344203949,
+          "metadata": {
+            "ayah": "43",
+            "surah": "42",
+            "surah_name": "Counsel",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Counsel\nSurah Number: 42\nAyah: 43\n\nVerse:\nAnd verily whoso is patient and forgiveth - lo! that, verily, is (of) the steadfast heart of things.\n\nTafsir:\nBut verily he who is patient and defend himself by retaliating and forgives excuses the wrong done to him — surely that patience and excusing is true constancy in such affairs that is to say it is one of those courses of action for which one must have firm resolve meaning those which are required of the believer by God’s Law.",
+          "type": "quran"
+        }
+      ],
+      "route": "quran",
+      "success": true
+    }
+  },
+  {
+    "test_id": "I02",
+    "request": {
+      "question": "Hadith about marriage",
+      "source": "hadith",
+      "top_k": 5
+    },
+    "http_status": 200,
+    "latency_ms": 68.794,
+    "response": {
+      "answer": "### 1. Sunan Ibn Majah — Hadith 1919\n\n**Chapter:** The Chapters on Marriage - كتاب النكاح\n\nIt was narrated from Aishah that: the Messenger of Allah said: “Marriage is part of my sunnah, and whoever does not follow my sunnah has nothing to do with me. Get married, for I will boast of your great numbers before the nations. Whoever has the means, let him get married, and whoever does not, then he should fast for it will diminish his desire.”\n\n---\n\n### 2. Sunan Ibn Majah — Hadith 1964\n\n**Chapter:** The Chapters on Marriage - كتاب النكاح\n\nIt was narrated that: Sahl bin Sa'd said: “A woman came to the Prophet and he said: 'Who will marry her ?' A man said: 'I will.' The Prophet said: 'Give her something, even if it is and iron ring.' He said: 'I do not have one.' He said: 'I marry her to you for what you know of the Quran.' ”\n\n---\n\n### 3. Sahih Bukhari — Hadith 5176\n\n**Chapter:** Wedlock; Marriage (Nikaah) - كتاب النكاح\n\nNarrated Sahl bin Sa`d: A woman presented herself to the Prophet (for marriage). A man said to him, \"O Allah's Apostle! (If you are not in need of her) marry her to me.\" The Prophet said, \"What have you got?\" The man said, \"I have nothing.\" The Prophet said (to him), \"Go and search for something) even if it were an iron ring.\" The man went and returned saying, \"No, I have not found anything, not even an iron ring; but this is my (Izar) waist sheet, and half of it is for her.\" He had no Rida' (upper garment). The Prophet said, \"What will she do with your waist sheet? If you wear it, she will have nothing over her; and if she wears it, you will have nothing over you.\" So the man sat down and when he had sat a long time, he got up (to leave). When the Prophet saw him (leaving), he called him back, or the man was called (for him), and he said to the man, \"How much of the Qur'an do you know (by heart)?\" The man replied I know such Sura and such Sura (by heart),\" naming the Suras The Prophet said, \"I have married her to you for what you know of the Qur'an .\"",
+      "answer_sources": [
+        {
+          "distance": 0.3630276620388031,
+          "metadata": {
+            "chain_indx": "38001, 20404, 10535, 53",
+            "chapter": "The Chapters on Marriage - كتاب النكاح",
+            "chapter_no": "9",
+            "hadith_id": "51912",
+            "hadith_no": "1919",
+            "source": "Sunan Ibn Majah"
+          },
+          "text": "It was narrated from Aishah that: the Messenger of Allah said: “Marriage is part of my sunnah, and whoever does not follow my sunnah has nothing to do with me. Get married, for I will boast of your great numbers before the nations. Whoever has the means, let him get married, and whoever does not, then he should fast for it will diminish his desire.”",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.37943053245544434,
+          "metadata": {
+            "chain_indx": "30478, 20617, 15373, 38",
+            "chapter": "The Chapters on Marriage - كتاب النكاح",
+            "chapter_no": "9",
+            "hadith_id": "51957",
+            "hadith_no": "1964",
+            "source": "Sunan Ibn Majah"
+          },
+          "text": "It was narrated that: Sahl bin Sa'd said: “A woman came to the Prophet and he said: 'Who will marry her ?' A man said: 'I will.' The Prophet said: 'Give her something, even if it is and iron ring.' He said: 'I do not have one.' He said: 'I marry her to you for what you know of the Quran.' ”",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.38374197483062744,
+          "metadata": {
+            "chain_indx": "30232, 20179, 11172, 399",
+            "chapter": "Wedlock; Marriage (Nikaah) - كتاب النكاح",
+            "chapter_no": "67",
+            "hadith_id": "4976",
+            "hadith_no": "5176",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated Sahl bin Sa`d: A woman presented herself to the Prophet (for marriage). A man said to him, \"O Allah's Apostle! (If you are not in need of her) marry her to me.\" The Prophet said, \"What have you got?\" The man said, \"I have nothing.\" The Prophet said (to him), \"Go and search for something) even if it were an iron ring.\" The man went and returned saying, \"No, I have not found anything, not even an iron ring; but this is my (Izar) waist sheet, and half of it is for her.\" He had no Rida' (upper garment). The Prophet said, \"What will she do with your waist sheet? If you wear it, she will have nothing over her; and if she wears it, you will have nothing over you.\" So the man sat down and when he had sat a long time, he got up (to leave). When the Prophet saw him (leaving), he called him back, or the man was called (for him), and he said to the man, \"How much of the Qur'an do you know (by heart)?\" The man replied I know such Sura and such Sura (by heart),\" naming the Suras The Prophet said, \"I have married her to you for what you know of the Qur'an .\"",
+          "type": "hadith"
+        }
+      ],
+      "count": 5,
+      "engine": "retrieval_only",
+      "generation_enabled": false,
+      "hadith_count": 5,
+      "question": "Hadith about marriage",
+      "quran_count": 0,
+      "retrieved": [
+        {
+          "distance": 0.3630276620388031,
+          "metadata": {
+            "chain_indx": "38001, 20404, 10535, 53",
+            "chapter": "The Chapters on Marriage - كتاب النكاح",
+            "chapter_no": "9",
+            "hadith_id": "51912",
+            "hadith_no": "1919",
+            "source": "Sunan Ibn Majah"
+          },
+          "text": "It was narrated from Aishah that: the Messenger of Allah said: “Marriage is part of my sunnah, and whoever does not follow my sunnah has nothing to do with me. Get married, for I will boast of your great numbers before the nations. Whoever has the means, let him get married, and whoever does not, then he should fast for it will diminish his desire.”",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.37943053245544434,
+          "metadata": {
+            "chain_indx": "30478, 20617, 15373, 38",
+            "chapter": "The Chapters on Marriage - كتاب النكاح",
+            "chapter_no": "9",
+            "hadith_id": "51957",
+            "hadith_no": "1964",
+            "source": "Sunan Ibn Majah"
+          },
+          "text": "It was narrated that: Sahl bin Sa'd said: “A woman came to the Prophet and he said: 'Who will marry her ?' A man said: 'I will.' The Prophet said: 'Give her something, even if it is and iron ring.' He said: 'I do not have one.' He said: 'I marry her to you for what you know of the Quran.' ”",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.38374197483062744,
+          "metadata": {
+            "chain_indx": "30232, 20179, 11172, 399",
+            "chapter": "Wedlock; Marriage (Nikaah) - كتاب النكاح",
+            "chapter_no": "67",
+            "hadith_id": "4976",
+            "hadith_no": "5176",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated Sahl bin Sa`d: A woman presented herself to the Prophet (for marriage). A man said to him, \"O Allah's Apostle! (If you are not in need of her) marry her to me.\" The Prophet said, \"What have you got?\" The man said, \"I have nothing.\" The Prophet said (to him), \"Go and search for something) even if it were an iron ring.\" The man went and returned saying, \"No, I have not found anything, not even an iron ring; but this is my (Izar) waist sheet, and half of it is for her.\" He had no Rida' (upper garment). The Prophet said, \"What will she do with your waist sheet? If you wear it, she will have nothing over her; and if she wears it, you will have nothing over you.\" So the man sat down and when he had sat a long time, he got up (to leave). When the Prophet saw him (leaving), he called him back, or the man was called (for him), and he said to the man, \"How much of the Qur'an do you know (by heart)?\" The man replied I know such Sura and such Sura (by heart),\" naming the Suras The Prophet said, \"I have married her to you for what you know of the Qur'an .\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.38475802540779114,
+          "metadata": {
+            "chain_indx": "30367, 22113, 10616, 13",
+            "chapter": "The Book on Marriage - كتاب النكاح عن رسول الله صلى الله عليه وسلم",
+            "chapter_no": "11",
+            "hadith_id": "31087",
+            "hadith_no": "1084",
+            "source": "Jami' al-Tirmidhi"
+          },
+          "text": "Abu Hurairah narrated that: The Messenger of Allah said: \"When someone whose religion and character you are pleased with proposes to (someone under the care) of one of you, then marry to him. If you do not do so, then there will be turmoil (Fitnah) in the land and abounding discord (Fasad).\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.38862907886505127,
+          "metadata": {
+            "chain_indx": "30021, 20472, 11062, 10535, 1799",
+            "chapter": "Wedlock; Marriage (Nikaah) - كتاب النكاح",
+            "chapter_no": "67",
+            "hadith_id": "4994",
+            "hadith_no": "5194",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated `Abdur-Rahman bin Yazid and Majammi bin Yazid: The same ,Hadith above: A man called Khidam married a daughter of his (to somebody) against her consent. 'If you fear that you shall not be able to deal justly with the orphan girls then marry (other) women of your choice.' (4.3) And if somebody says to the guardian (of a woman), \"Marry me to soand- so,\" and the guardian remained silent or said to him, \"What have you got?\" And the other said, \"I have so much and so much (Mahr),\" or kept quiet, and then the guardian said, \"I have married her to you,\" then the marriage is valid (legal). This narration was told by Sahl on the authority of the Prophet.",
+          "type": "hadith"
+        }
+      ],
+      "route": "hadith",
+      "success": true
+    }
+  },
+  {
+    "test_id": "I03",
+    "request": {
+      "question": "Quran and Hadith references on charity",
+      "source": "both",
+      "top_k": 5
+    },
+    "http_status": 200,
+    "latency_ms": 77.832,
+    "response": {
+      "answer": "### 1. Sahih Bukhari — Hadith 1436\n\n**Chapter:** Obligatory Charity Tax (Zakat) - كتاب الزكاة\n\nNarrated Abu Mas`ud: When the verses of charity were revealed, we used to work as porters. A man came and distributed objects of charity in abundance. And they (the people) said, \"He is showing off.\" And another man came and gave a Sa (a small measure of food grains); they said, \"Allah is not in need of this small amount of charity.\" And then the Divine Inspiration came: \"Those who criticize such of the believers who give in charity voluntarily and those who could not find to give in charity except what is available to them.\" (9.79).\n\n---\n\n### 2. Jami' al-Tirmidhi — Hadith 662\n\n**Chapter:** The Book on Zakat - كتاب الزكاة عن رسول الله صلى الله عليه وسلم\n\nAbu Hurairah narrated that : the Messenger of Allah said: \"Indeed Allah accepts charity, and He accepts it with His Right (Hand) to nurture it for one of you, just like one of you would nuture his foal, until the bite (of food) becomes as large as Uhud.\" The Book of Allah, the Mighty and Sublime testifies to that: 'He accepts repentance from His worshipers, and accepts charity.'And: 'Allah will destroy Riba and give increase for charity.' (Abu Eisa) said: This Hadith is (Hasan) Sahih.\n\n---\n\n### 3. Sahih Muslim — Hadith 1704\n\n**Chapter:** The Book of Prayer (Travellers) - كتاب صلاة المسافرين وقصرها\n\nAbu Dharr reported Allah's Apostle (may peace be upon him) as saying: In the morning charity is due from every bone in the body of every one of you. Every utterance of Allah's glorification is an act of charity. Every utterance of praise of Him is an act of charity, every utterance of profession of His Oneness is an act of charity, every utterance of profession of His Greatness is an act of charity, enjoining good is an act of charity, forbidding what is distreputable is an act of charity, and two rak'ahs which one prays in the forenoon will suffice.",
+      "answer_sources": [
+        {
+          "distance": 0.3797076344490051,
+          "metadata": {
+            "chain_indx": "30359, 20020, 11060, 11353, 402",
+            "chapter": "Obligatory Charity Tax (Zakat) - كتاب الزكاة",
+            "chapter_no": "24",
+            "hadith_id": "24",
+            "hadith_no": "1436",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated Abu Mas`ud: When the verses of charity were revealed, we used to work as porters. A man came and distributed objects of charity in abundance. And they (the people) said, \"He is showing off.\" And another man came and gave a Sa (a small measure of food grains); they said, \"Allah is not in need of this small amount of charity.\" And then the Divine Inspiration came: \"Those who criticize such of the believers who give in charity voluntarily and those who could not find to give in charity except what is available to them.\" (9.79).",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.38288724422454834,
+          "metadata": {
+            "chain_indx": "30216, 20032, 19848, 10535, 13",
+            "chapter": "The Book on Zakat - كتاب الزكاة عن رسول الله صلى الله عليه وسلم",
+            "chapter_no": "7",
+            "hadith_id": "30663",
+            "hadith_no": "662",
+            "source": "Jami' al-Tirmidhi"
+          },
+          "text": "Abu Hurairah narrated that : the Messenger of Allah said: \"Indeed Allah accepts charity, and He accepts it with His Right (Hand) to nurture it for one of you, just like one of you would nuture his foal, until the bite (of food) becomes as large as Uhud.\" The Book of Allah, the Mighty and Sublime testifies to that: 'He accepts repentance from His worshipers, and accepts charity.'And: 'Allah will destroy Riba and give increase for charity.' (Abu Eisa) said: This Hadith is (Hasan) Sahih.",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.39349496364593506,
+          "metadata": {
+            "chain_indx": "11307, 11729, 10726, 11316, 11114, 23",
+            "chapter": "The Book of Prayer (Travellers) - كتاب صلاة المسافرين وقصرها",
+            "chapter_no": "7",
+            "hadith_id": "11684",
+            "hadith_no": "1704",
+            "source": "Sahih Muslim"
+          },
+          "text": "Abu Dharr reported Allah's Apostle (may peace be upon him) as saying: In the morning charity is due from every bone in the body of every one of you. Every utterance of Allah's glorification is an act of charity. Every utterance of praise of Him is an act of charity, every utterance of profession of His Oneness is an act of charity, every utterance of profession of His Greatness is an act of charity, enjoining good is an act of charity, forbidding what is distreputable is an act of charity, and two rak'ahs which one prays in the forenoon will suffice.",
+          "type": "hadith"
+        }
+      ],
+      "count": 10,
+      "engine": "retrieval_only",
+      "generation_enabled": false,
+      "hadith_count": 5,
+      "question": "Quran and Hadith references on charity",
+      "quran_count": 5,
+      "retrieved": [
+        {
+          "distance": 0.3797076344490051,
+          "metadata": {
+            "chain_indx": "30359, 20020, 11060, 11353, 402",
+            "chapter": "Obligatory Charity Tax (Zakat) - كتاب الزكاة",
+            "chapter_no": "24",
+            "hadith_id": "24",
+            "hadith_no": "1436",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated Abu Mas`ud: When the verses of charity were revealed, we used to work as porters. A man came and distributed objects of charity in abundance. And they (the people) said, \"He is showing off.\" And another man came and gave a Sa (a small measure of food grains); they said, \"Allah is not in need of this small amount of charity.\" And then the Divine Inspiration came: \"Those who criticize such of the believers who give in charity voluntarily and those who could not find to give in charity except what is available to them.\" (9.79).",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.38288724422454834,
+          "metadata": {
+            "chain_indx": "30216, 20032, 19848, 10535, 13",
+            "chapter": "The Book on Zakat - كتاب الزكاة عن رسول الله صلى الله عليه وسلم",
+            "chapter_no": "7",
+            "hadith_id": "30663",
+            "hadith_no": "662",
+            "source": "Jami' al-Tirmidhi"
+          },
+          "text": "Abu Hurairah narrated that : the Messenger of Allah said: \"Indeed Allah accepts charity, and He accepts it with His Right (Hand) to nurture it for one of you, just like one of you would nuture his foal, until the bite (of food) becomes as large as Uhud.\" The Book of Allah, the Mighty and Sublime testifies to that: 'He accepts repentance from His worshipers, and accepts charity.'And: 'Allah will destroy Riba and give increase for charity.' (Abu Eisa) said: This Hadith is (Hasan) Sahih.",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.39349496364593506,
+          "metadata": {
+            "chain_indx": "11307, 11729, 10726, 11316, 11114, 23",
+            "chapter": "The Book of Prayer (Travellers) - كتاب صلاة المسافرين وقصرها",
+            "chapter_no": "7",
+            "hadith_id": "11684",
+            "hadith_no": "1704",
+            "source": "Sahih Muslim"
+          },
+          "text": "Abu Dharr reported Allah's Apostle (may peace be upon him) as saying: In the morning charity is due from every bone in the body of every one of you. Every utterance of Allah's glorification is an act of charity. Every utterance of praise of Him is an act of charity, every utterance of profession of His Oneness is an act of charity, every utterance of profession of His Greatness is an act of charity, enjoining good is an act of charity, forbidding what is distreputable is an act of charity, and two rak'ahs which one prays in the forenoon will suffice.",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.39827537536621094,
+          "metadata": {
+            "chain_indx": "30437, 28603, 10704, 18966, 18973, 23",
+            "chapter": "Chapters on Righteousness And Maintaining Good Relations With Relatives - كتاب البر والصلة عن رسول الله صلى الله عليه وسلم",
+            "chapter_no": "27",
+            "hadith_id": "32036",
+            "hadith_no": "2083",
+            "source": "Jami' al-Tirmidhi"
+          },
+          "text": "Abu Dharr narrated that the Messenger of Allah said : \"Your smiling in the face of your brother is charity, commanding good and forbidding evil is charity, your giving directions to a man lost in the land is charity for you. Your seeing for a man with bad sight is a charity for you, your removal of a rock, a thorn or a bone from the road is charity for you. Your pouring what remains from your bucket into the bucket of your brother is charity for you.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.40027672052383423,
+          "metadata": {
+            "chain_indx": "20040, 20299, 11065, 10511, 423",
+            "chapter": "Obligatory Charity Tax (Zakat) - كتاب الزكاة",
+            "chapter_no": "24",
+            "hadith_id": "24",
+            "hadith_no": "1448",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated Hakim bin Hizam: The Prophet said, \"The upper hand is better than the lower hand (i.e. he who gives in charity is better than him who takes it). One should start giving first to his dependents. And the best object of charity is that which is given by a wealthy person (from the money which is left after his expenses). And whoever abstains from asking others for some financial help, Allah will give him and save him from asking others, Allah will make him self-sufficient.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.4621577262878418,
+          "metadata": {
+            "ayah": "263",
+            "surah": "2",
+            "surah_name": "The Cow",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Cow\nSurah Number: 2\nAyah: 263\n\nVerse:\nA kind word with forgiveness is better than almsgiving followed by injury. Allah is Absolute, Clement.\n\nTafsir:\nHonourable words kind talk and a generous reply to the beggar and forgiveness towards him for his persistence are better than a voluntary almsgiving followed by injury through reproach and deriding him for his begging; and God is Independent of the voluntary almsgiving of His servants Forbearing in His delaying the punishment of the reproachful and injurious one.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.4677090048789978,
+          "metadata": {
+            "ayah": "18",
+            "surah": "57",
+            "surah_name": "Iron",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Iron\nSurah Number: 57\nAyah: 18\n\nVerse:\nLo! those who give alms, both men and women, and lend unto Allah a goodly loan, it will be doubled for them, and theirs will be a rich reward.\n\nTafsir:\nIndeed men who give voluntary alms al-mussaddiqīna derives from the infinitive al-tasadduq ‘to give voluntary alms’; the tā’ of the original mutasaddiqīna has been assimilated with the sād and women who give voluntary alms a variant reading for both has the softened form with a single sād musaddiqīna and musaddiqāti which derives from al-tasdīq ‘to affirm the truth of’ ‘to believe in’ and those of them who have lent God a goodly loan this refers back to both the men and women with the masculine plural of predominance; the supplementing of a verb aqradū ‘who lent’ to a noun of action al-mussaddiqāt at the point of the relative clause of the al- is because in that position it the noun functions as a verb; the mention of the ‘loan’ together with its qualification ‘goodly’ after the mention of ‘the giving of voluntary alms’ is intended to define it it will be multiplied yudā‘afu is also read as yuda‘‘afu namely their loan will multiplied for them and they will have a generous reward.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.48340874910354614,
+          "metadata": {
+            "ayah": "84",
+            "surah": "28",
+            "surah_name": "The Story",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Story\nSurah Number: 28\nAyah: 84\n\nVerse:\nWhoso bringeth a good deed, he will have better than the same; while as for him who bringeth an ill-deed, those who do ill-deeds will be requited only what they did.\n\nTafsir:\nWhoever brings a good deed shall have better than it as a reward because of it and this will be the like of it tenfold; while whoever brings an evil deed those who commit evil deeds shall only be requited the requital for what they used to do in other words only the like of it.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.48408395051956177,
+          "metadata": {
+            "ayah": "79",
+            "surah": "9",
+            "surah_name": "Repentance",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Repentance\nSurah Number: 9\nAyah: 79\n\nVerse:\nThose who point at such of the believers as give the alms willingly and such as can find naught to give but their endeavours, and deride them - Allah (Himself) derideth them. Theirs will be a painful doom.\n\nTafsir:\nWhen the verse concerning ‘voluntary alms’ Q. 975 was revealed a man came and gave a large amount as voluntary alms so the hypocrites said ‘He is merely showing off!’ Another man then came and gave a moderate measure of food and so they said ‘God has no need of this man’s charity!’ The following was then revealed Those who alladhīna is the subject find fault with defame the believers who offer alms voluntarily performing supererogation and such as find nothing to offer but their endeavours nothing but what they are capable of and offer it; and deride them and the predicate of the mentioned subject is the following — God Himself derides them He has requited them for their derision and theirs will be a painful chastisement.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.4863598942756653,
+          "metadata": {
+            "ayah": "89",
+            "surah": "27",
+            "surah_name": "The Ant",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Ant\nSurah Number: 27\nAyah: 89\n\nVerse:\nWhoso bringeth a good deed will have better than its worth; and such are safe from fear that Day.\n\nTafsir:\nWhoever brings a good deed namely the profession of ‘there is no god but God’ on the Day of Resurrection shall have good shall have a reward for it because of it this khayrun is not the comparative ‘better’ since there is no deed better than a good deed. In another verse it is stated that he shall have tenfold the like of it Q. 6160; and they namely those who bring such good deeds shall be secure from the terror of that day min faza‘i yawmi’idhin if read as a genitive annexation; or min faza‘in yawma’idhin ‘from terror on that day’.",
+          "type": "quran"
+        }
+      ],
+      "route": "both",
+      "success": true
+    }
+  },
+  {
+    "test_id": "I04",
+    "request": {
+      "question": "What does the Quran say about patience?",
+      "source": "auto",
+      "top_k": 3
+    },
+    "http_status": 200,
+    "latency_ms": 60.677,
+    "response": {
+      "answer": "### 1. Quran — Hûd (11:115)\n\nQuran\n\nSurah: Hûd\nSurah Number: 11\nAyah: 115\n\nVerse:\nAnd have patience, (O Muhammad), for lo! Allah loseth not the wages of the good.\n\nTafsir:\nAnd be patient O Muhammad (s) in enduring the harm inflicted upon you by your people or in performing prayer for indeed God does not waste the wage of those who are virtuous by patiently enduring through acts of obedience to God.\n\n---\n\n### 2. Quran — The Romans (30:60)\n\nQuran\n\nSurah: The Romans\nSurah Number: 30\nAyah: 60\n\nVerse:\nSo have patience (O Muhammad)! Allah’s promise is the very truth, and let not those who have no certainty make thee impatient.\n\nTafsir:\nSo be patient. Surely God’s promise to give you victory over them is true. And do not let them cause you to be inconstant those who are uncertain of the Resurrection in other words do not let them cause you to succumb to inconstancy and frivolity by abandoning patience that is to say do not abandon it.\n\n---\n\n### 3. Quran — The Wind-Curved Sandhills (46:35)\n\nQuran\n\nSurah: The Wind-Curved Sandhills\nSurah Number: 46\nAyah: 35\n\nVerse:\nThen have patience (O Muhammad) even as the stout of heart among the messengers (of old) had patience, and seek not to hasten on (the doom) for them. On the day when they see that which they are promised (it will seem to them) as though they had tarried but an hour of daylight. A clear message. Shall any be destroyed save evil-living folk ?\n\nTafsir:\nSo endure with patience the harm done to you by your people just as the resolute those of constancy and power of endurance during hardships from among the messengers endured with patience before you so that you may be one of resolve like them min of mina’l-rusuli is explicative as all of them were men of resolve; but some say that this particle min is actually meant to be partitive since excluded from their number are Adam on the basis of God’s saying exalted be He And We did not find in him any constancy Q. 20115; and Jonah on the basis of His words And do not be like the One of the fish Q. 6848. And do not seek to hasten it for them for your people the sending down of the chastisement on them. Some say that he the Prophet seemed by this stage to have become exasperated because of them and desired that chastisement be sent down on them which is why he was enjoined to exercise patience and to refrain from hastening the chastisement for them — for it would befall them eventually without doubt. It shall seem for them on the day when they see what they are promised of chastisement in the Hereafter given its long duration as though they had tarried in this world by their reckoning only an hour of a day. This Qur’ān is a communication a proclamation from God to you. So shall any be destroyed that is to say none shall be destroyed upon seeing the chastisement but the immoral folk? that is to say the disbelieving folk.",
+      "answer_sources": [
+        {
+          "distance": 0.3517684042453766,
+          "metadata": {
+            "ayah": "115",
+            "surah": "11",
+            "surah_name": "Hûd",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Hûd\nSurah Number: 11\nAyah: 115\n\nVerse:\nAnd have patience, (O Muhammad), for lo! Allah loseth not the wages of the good.\n\nTafsir:\nAnd be patient O Muhammad (s) in enduring the harm inflicted upon you by your people or in performing prayer for indeed God does not waste the wage of those who are virtuous by patiently enduring through acts of obedience to God.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.3594473898410797,
+          "metadata": {
+            "ayah": "60",
+            "surah": "30",
+            "surah_name": "The Romans",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Romans\nSurah Number: 30\nAyah: 60\n\nVerse:\nSo have patience (O Muhammad)! Allah’s promise is the very truth, and let not those who have no certainty make thee impatient.\n\nTafsir:\nSo be patient. Surely God’s promise to give you victory over them is true. And do not let them cause you to be inconstant those who are uncertain of the Resurrection in other words do not let them cause you to succumb to inconstancy and frivolity by abandoning patience that is to say do not abandon it.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.3752264976501465,
+          "metadata": {
+            "ayah": "35",
+            "surah": "46",
+            "surah_name": "The Wind-Curved Sandhills",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Wind-Curved Sandhills\nSurah Number: 46\nAyah: 35\n\nVerse:\nThen have patience (O Muhammad) even as the stout of heart among the messengers (of old) had patience, and seek not to hasten on (the doom) for them. On the day when they see that which they are promised (it will seem to them) as though they had tarried but an hour of daylight. A clear message. Shall any be destroyed save evil-living folk ?\n\nTafsir:\nSo endure with patience the harm done to you by your people just as the resolute those of constancy and power of endurance during hardships from among the messengers endured with patience before you so that you may be one of resolve like them min of mina’l-rusuli is explicative as all of them were men of resolve; but some say that this particle min is actually meant to be partitive since excluded from their number are Adam on the basis of God’s saying exalted be He And We did not find in him any constancy Q. 20115; and Jonah on the basis of His words And do not be like the One of the fish Q. 6848. And do not seek to hasten it for them for your people the sending down of the chastisement on them. Some say that he the Prophet seemed by this stage to have become exasperated because of them and desired that chastisement be sent down on them which is why he was enjoined to exercise patience and to refrain from hastening the chastisement for them — for it would befall them eventually without doubt. It shall seem for them on the day when they see what they are promised of chastisement in the Hereafter given its long duration as though they had tarried in this world by their reckoning only an hour of a day. This Qur’ān is a communication a proclamation from God to you. So shall any be destroyed that is to say none shall be destroyed upon seeing the chastisement but the immoral folk? that is to say the disbelieving folk.",
+          "type": "quran"
+        }
+      ],
+      "count": 3,
+      "engine": "retrieval_only",
+      "generation_enabled": false,
+      "hadith_count": 0,
+      "question": "What does the Quran say about patience?",
+      "quran_count": 3,
+      "retrieved": [
+        {
+          "distance": 0.3517684042453766,
+          "metadata": {
+            "ayah": "115",
+            "surah": "11",
+            "surah_name": "Hûd",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Hûd\nSurah Number: 11\nAyah: 115\n\nVerse:\nAnd have patience, (O Muhammad), for lo! Allah loseth not the wages of the good.\n\nTafsir:\nAnd be patient O Muhammad (s) in enduring the harm inflicted upon you by your people or in performing prayer for indeed God does not waste the wage of those who are virtuous by patiently enduring through acts of obedience to God.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.3594473898410797,
+          "metadata": {
+            "ayah": "60",
+            "surah": "30",
+            "surah_name": "The Romans",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Romans\nSurah Number: 30\nAyah: 60\n\nVerse:\nSo have patience (O Muhammad)! Allah’s promise is the very truth, and let not those who have no certainty make thee impatient.\n\nTafsir:\nSo be patient. Surely God’s promise to give you victory over them is true. And do not let them cause you to be inconstant those who are uncertain of the Resurrection in other words do not let them cause you to succumb to inconstancy and frivolity by abandoning patience that is to say do not abandon it.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.3752264976501465,
+          "metadata": {
+            "ayah": "35",
+            "surah": "46",
+            "surah_name": "The Wind-Curved Sandhills",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Wind-Curved Sandhills\nSurah Number: 46\nAyah: 35\n\nVerse:\nThen have patience (O Muhammad) even as the stout of heart among the messengers (of old) had patience, and seek not to hasten on (the doom) for them. On the day when they see that which they are promised (it will seem to them) as though they had tarried but an hour of daylight. A clear message. Shall any be destroyed save evil-living folk ?\n\nTafsir:\nSo endure with patience the harm done to you by your people just as the resolute those of constancy and power of endurance during hardships from among the messengers endured with patience before you so that you may be one of resolve like them min of mina’l-rusuli is explicative as all of them were men of resolve; but some say that this particle min is actually meant to be partitive since excluded from their number are Adam on the basis of God’s saying exalted be He And We did not find in him any constancy Q. 20115; and Jonah on the basis of His words And do not be like the One of the fish Q. 6848. And do not seek to hasten it for them for your people the sending down of the chastisement on them. Some say that he the Prophet seemed by this stage to have become exasperated because of them and desired that chastisement be sent down on them which is why he was enjoined to exercise patience and to refrain from hastening the chastisement for them — for it would befall them eventually without doubt. It shall seem for them on the day when they see what they are promised of chastisement in the Hereafter given its long duration as though they had tarried in this world by their reckoning only an hour of a day. This Qur’ān is a communication a proclamation from God to you. So shall any be destroyed that is to say none shall be destroyed upon seeing the chastisement but the immoral folk? that is to say the disbelieving folk.",
+          "type": "quran"
+        }
+      ],
+      "route": "quran",
+      "success": true
+    }
+  },
+  {
+    "test_id": "I05",
+    "request": {
+      "question": "Hadith about intentions",
+      "source": "auto",
+      "top_k": 3
+    },
+    "http_status": 200,
+    "latency_ms": 61.595,
+    "response": {
+      "answer": "### 1. Jami' al-Tirmidhi — Hadith 1647\n\n**Chapter:** The Book on Virtues of Jihad - كتاب فضائل الجهاد عن رسول الله صلى الله عليه وسلم\n\nNarrated 'Umar bin Al-Khattab: That the Messenger of Allah (ﷺ) said: \"Deeds are but with intentions, and for the man is only what he intended. So one whose emigration was to Allah and His Messenger, then his emigration was to Allah and His Messenger. And one whose emigration was to the world, to attain some of it, or woman, to marry her, then his emigration was to what he emigrated.[Abu 'Eisa said:] This Hadith is Hasan Sahih. Malik bin Anas, Sufyan Ath-Thawri and more than one of the A'immah narrated this Hadith from Yahya bin Sa'eed. And we do not know of it except as a narration from Yahya bin Sa'eed Al-Ansari. 'Abdur Rahman bin Mahdi said: \"It is necessary that we put this Hadith in every chapter.\"\n\n---\n\n### 2. Sunan an-Nasa'i — Hadith 3794\n\n**Chapter:** The Book of Oaths and Vows - كتاب الأيمان والنذور\n\nIt was narrated from 'Umar bin Al-Khattab that the Prophet said: \"Actions are but by intentions, and each person will have but that which he intended. Thus, he whose emigration was for the sake of Allah and His Messenger, his emigration was for the sake of Allah and His Messenger, and he whose emigration was to achieve some worldly gain or to take some woman in marriage, his emigration was for that for which he emigrated.\"\n\n---\n\n### 3. Sunan an-Nasa'i — Hadith 75\n\n**Chapter:** The Book of Purification - كتاب الطهارة\n\nIt was narrated that 'Umar bin Al-Khattab (may Allah be pleased with him) said: \"The Messenger of Allah said: 'Actions are only done with intentions, and every man shall have what he intended. Thus he whose emigration was for Allah and His Messenger, his emigration was for Allah and His Messenger, and he whose emigration was to achieve some worldly benefit or to take some woman in marriage, his emigration was for that which he intended.\"",
+      "answer_sources": [
+        {
+          "distance": 0.3814924955368042,
+          "metadata": {
+            "chain_indx": "30170, 20259, 11062, 11213, 3",
+            "chapter": "The Book on Virtues of Jihad - كتاب فضائل الجهاد عن رسول الله صلى الله عليه وسلم",
+            "chapter_no": "22",
+            "hadith_id": "31704",
+            "hadith_no": "1647",
+            "source": "Jami' al-Tirmidhi"
+          },
+          "text": "Narrated 'Umar bin Al-Khattab: That the Messenger of Allah (ﷺ) said: \"Deeds are but with intentions, and for the man is only what he intended. So one whose emigration was to Allah and His Messenger, then his emigration was to Allah and His Messenger. And one whose emigration was to the world, to attain some of it, or woman, to marry her, then his emigration was to what he emigrated.[Abu 'Eisa said:] This Hadith is Hasan Sahih. Malik bin Anas, Sufyan Ath-Thawri and more than one of the A'immah narrated this Hadith from Yahya bin Sa'eed. And we do not know of it except as a narration from Yahya bin Sa'eed Al-Ansari. 'Abdur Rahman bin Mahdi said: \"It is necessary that we put this Hadith in every chapter.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.41467809677124023,
+          "metadata": {
+            "chain_indx": "30123, 20031, 11213, 3",
+            "chapter": "The Book of Oaths and Vows - كتاب الأيمان والنذور",
+            "chapter_no": "35",
+            "hadith_id": "43809",
+            "hadith_no": "3794",
+            "source": "Sunan an-Nasa'i"
+          },
+          "text": "It was narrated from 'Umar bin Al-Khattab that the Prophet said: \"Actions are but by intentions, and each person will have but that which he intended. Thus, he whose emigration was for the sake of Allah and His Messenger, his emigration was for the sake of Allah and His Messenger, and he whose emigration was to achieve some worldly gain or to take some woman in marriage, his emigration was for that for which he emigrated.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.42430174350738525,
+          "metadata": {
+            "chain_indx": "30459, 20022, 36017, 30234, 20001, 11062, 11213, 3",
+            "chapter": "The Book of Purification - كتاب الطهارة",
+            "chapter_no": "1",
+            "hadith_id": "40075",
+            "hadith_no": "75",
+            "source": "Sunan an-Nasa'i"
+          },
+          "text": "It was narrated that 'Umar bin Al-Khattab (may Allah be pleased with him) said: \"The Messenger of Allah said: 'Actions are only done with intentions, and every man shall have what he intended. Thus he whose emigration was for Allah and His Messenger, his emigration was for Allah and His Messenger, and he whose emigration was to achieve some worldly benefit or to take some woman in marriage, his emigration was for that which he intended.\"",
+          "type": "hadith"
+        }
+      ],
+      "count": 3,
+      "engine": "retrieval_only",
+      "generation_enabled": false,
+      "hadith_count": 3,
+      "question": "Hadith about intentions",
+      "quran_count": 0,
+      "retrieved": [
+        {
+          "distance": 0.3814924955368042,
+          "metadata": {
+            "chain_indx": "30170, 20259, 11062, 11213, 3",
+            "chapter": "The Book on Virtues of Jihad - كتاب فضائل الجهاد عن رسول الله صلى الله عليه وسلم",
+            "chapter_no": "22",
+            "hadith_id": "31704",
+            "hadith_no": "1647",
+            "source": "Jami' al-Tirmidhi"
+          },
+          "text": "Narrated 'Umar bin Al-Khattab: That the Messenger of Allah (ﷺ) said: \"Deeds are but with intentions, and for the man is only what he intended. So one whose emigration was to Allah and His Messenger, then his emigration was to Allah and His Messenger. And one whose emigration was to the world, to attain some of it, or woman, to marry her, then his emigration was to what he emigrated.[Abu 'Eisa said:] This Hadith is Hasan Sahih. Malik bin Anas, Sufyan Ath-Thawri and more than one of the A'immah narrated this Hadith from Yahya bin Sa'eed. And we do not know of it except as a narration from Yahya bin Sa'eed Al-Ansari. 'Abdur Rahman bin Mahdi said: \"It is necessary that we put this Hadith in every chapter.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.41467809677124023,
+          "metadata": {
+            "chain_indx": "30123, 20031, 11213, 3",
+            "chapter": "The Book of Oaths and Vows - كتاب الأيمان والنذور",
+            "chapter_no": "35",
+            "hadith_id": "43809",
+            "hadith_no": "3794",
+            "source": "Sunan an-Nasa'i"
+          },
+          "text": "It was narrated from 'Umar bin Al-Khattab that the Prophet said: \"Actions are but by intentions, and each person will have but that which he intended. Thus, he whose emigration was for the sake of Allah and His Messenger, his emigration was for the sake of Allah and His Messenger, and he whose emigration was to achieve some worldly gain or to take some woman in marriage, his emigration was for that for which he emigrated.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.42430174350738525,
+          "metadata": {
+            "chain_indx": "30459, 20022, 36017, 30234, 20001, 11062, 11213, 3",
+            "chapter": "The Book of Purification - كتاب الطهارة",
+            "chapter_no": "1",
+            "hadith_id": "40075",
+            "hadith_no": "75",
+            "source": "Sunan an-Nasa'i"
+          },
+          "text": "It was narrated that 'Umar bin Al-Khattab (may Allah be pleased with him) said: \"The Messenger of Allah said: 'Actions are only done with intentions, and every man shall have what he intended. Thus he whose emigration was for Allah and His Messenger, his emigration was for Allah and His Messenger, and he whose emigration was to achieve some worldly benefit or to take some woman in marriage, his emigration was for that which he intended.\"",
+          "type": "hadith"
+        }
+      ],
+      "route": "hadith",
+      "success": true
+    }
+  },
+  {
+    "test_id": "I06",
+    "request": {
+      "question": "What does Islam teach about kindness?",
+      "source": "auto",
+      "top_k": 3
+    },
+    "http_status": 200,
+    "latency_ms": 70.612,
+    "response": {
+      "answer": "### 1. Sahih Muslim — Hadith 6766\n\n**Chapter:** The Book of Virtue; Good Manners and Joining of the Ties of Relationship - كتاب البر والصلة والآداب\n\n'A'isha, the wife of Allah's Apostle (may peace be upon him), reported that Allah's Messenger (may peace be upon him) said: 'A'isha, verily Allah is kind and He loves kindness and confers upon kindness which he does not confer upon severity and does not confer upon anything else besides it (kindness).\n\n---\n\n### 2. Sahih Bukhari — Hadith 28\n\n**Chapter:** Belief - كتاب الإيمان\n\nNarrated 'Abdullah bin 'Amr: A person asked Allah's Apostle . \"What (sort of) deeds in or (what qualities of) Islam are good?\" He replied, \"To feed (the poor) and greet those whom you know and those whom you don't know.\"\n\n---\n\n### 3. Sahih Bukhari — Hadith 2989\n\n**Chapter:** Fighting for the Cause of Allah (Jihaad) - كتاب الجهاد والسير\n\nNarrated Abu Huraira: Allah's Apostle said, \"There is a (compulsory) Sadaqa (charity) to be given for every joint of the human body (as a sign of gratitude to Allah) everyday the sun rises. To judge justly between two persons is regarded as Sadaqa, and to help a man concerning his riding animal by helping him to ride it or by lifting his luggage on to it, is also regarded as Sadaqa, and (saying) a good word is also Sadaqa, and every step taken on one's way to offer the compulsory prayer (in the mosque) is also Sadaqa and to remove a harmful thing from the way is also Sadaqa.\"",
+      "answer_sources": [
+        {
+          "distance": 0.5826369524002075,
+          "metadata": {
+            "chain_indx": "30487, 20029, 26010, 11234, 11239, 11455",
+            "chapter": "The Book of Virtue; Good Manners and Joining of the Ties of Relationship - كتاب البر والصلة والآداب",
+            "chapter_no": "46",
+            "hadith_id": "16666",
+            "hadith_no": "6766",
+            "source": "Sahih Muslim"
+          },
+          "text": "'A'isha, the wife of Allah's Apostle (may peace be upon him), reported that Allah's Messenger (may peace be upon him) said: 'A'isha, verily Allah is kind and He loves kindness and confers upon kindness which he does not confer upon severity and does not confer upon anything else besides it (kindness).",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.5981714725494385,
+          "metadata": {
+            "chain_indx": "30367, 20023, 11411, 11410, 29",
+            "chapter": "Belief - كتاب الإيمان",
+            "chapter_no": "2",
+            "hadith_id": "28",
+            "hadith_no": "28",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated 'Abdullah bin 'Amr: A person asked Allah's Apostle . \"What (sort of) deeds in or (what qualities of) Islam are good?\" He replied, \"To feed (the poor) and greet those whom you know and those whom you don't know.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.5999191403388977,
+          "metadata": {
+            "chain_indx": "30312, 20121, 20115, 11447, 13",
+            "chapter": "Fighting for the Cause of Allah (Jihaad) - كتاب الجهاد والسير",
+            "chapter_no": "56",
+            "hadith_id": "2871",
+            "hadith_no": "2989",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated Abu Huraira: Allah's Apostle said, \"There is a (compulsory) Sadaqa (charity) to be given for every joint of the human body (as a sign of gratitude to Allah) everyday the sun rises. To judge justly between two persons is regarded as Sadaqa, and to help a man concerning his riding animal by helping him to ride it or by lifting his luggage on to it, is also regarded as Sadaqa, and (saying) a good word is also Sadaqa, and every step taken on one's way to offer the compulsory prayer (in the mosque) is also Sadaqa and to remove a harmful thing from the way is also Sadaqa.\"",
+          "type": "hadith"
+        }
+      ],
+      "count": 6,
+      "engine": "retrieval_only",
+      "generation_enabled": false,
+      "hadith_count": 3,
+      "question": "What does Islam teach about kindness?",
+      "quran_count": 3,
+      "retrieved": [
+        {
+          "distance": 0.5826369524002075,
+          "metadata": {
+            "chain_indx": "30487, 20029, 26010, 11234, 11239, 11455",
+            "chapter": "The Book of Virtue; Good Manners and Joining of the Ties of Relationship - كتاب البر والصلة والآداب",
+            "chapter_no": "46",
+            "hadith_id": "16666",
+            "hadith_no": "6766",
+            "source": "Sahih Muslim"
+          },
+          "text": "'A'isha, the wife of Allah's Apostle (may peace be upon him), reported that Allah's Messenger (may peace be upon him) said: 'A'isha, verily Allah is kind and He loves kindness and confers upon kindness which he does not confer upon severity and does not confer upon anything else besides it (kindness).",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.5981714725494385,
+          "metadata": {
+            "chain_indx": "30367, 20023, 11411, 11410, 29",
+            "chapter": "Belief - كتاب الإيمان",
+            "chapter_no": "2",
+            "hadith_id": "28",
+            "hadith_no": "28",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated 'Abdullah bin 'Amr: A person asked Allah's Apostle . \"What (sort of) deeds in or (what qualities of) Islam are good?\" He replied, \"To feed (the poor) and greet those whom you know and those whom you don't know.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.5999191403388977,
+          "metadata": {
+            "chain_indx": "30312, 20121, 20115, 11447, 13",
+            "chapter": "Fighting for the Cause of Allah (Jihaad) - كتاب الجهاد والسير",
+            "chapter_no": "56",
+            "hadith_id": "2871",
+            "hadith_no": "2989",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated Abu Huraira: Allah's Apostle said, \"There is a (compulsory) Sadaqa (charity) to be given for every joint of the human body (as a sign of gratitude to Allah) everyday the sun rises. To judge justly between two persons is regarded as Sadaqa, and to help a man concerning his riding animal by helping him to ride it or by lifting his luggage on to it, is also regarded as Sadaqa, and (saying) a good word is also Sadaqa, and every step taken on one's way to offer the compulsory prayer (in the mosque) is also Sadaqa and to remove a harmful thing from the way is also Sadaqa.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.6175815463066101,
+          "metadata": {
+            "ayah": "199",
+            "surah": "7",
+            "surah_name": "The Heights",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Heights\nSurah Number: 7\nAyah: 199\n\nVerse:\nKeep to forgiveness (O Muhammad), and enjoin kindness, and turn away from the ignorant.\n\nTafsir:\nIndulge people with forgiveness accepting what issues spontaneously from people’s manners of behaviour and do not scrutinise them and enjoin kindness decency and turn away from the ignorant and do not counter their stupidity with the like.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.6410214304924011,
+          "metadata": {
+            "ayah": "7",
+            "surah": "107",
+            "surah_name": "Small Kindnesses",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Small Kindnesses\nSurah Number: 107\nAyah: 7\n\nVerse:\nYet refuse small kindnesses!\n\nTafsir:\nand deny aid as insignificant as a needle a hatchet a cooking pot or a bowl.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.6503732204437256,
+          "metadata": {
+            "ayah": "90",
+            "surah": "16",
+            "surah_name": "The Bee",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Bee\nSurah Number: 16\nAyah: 90\n\nVerse:\nLo! Allah enjoineth justice and kindness, and giving to kinsfolk, and forbiddeth lewdness and abomination and wickedness. He exhorteth you in order that ye may take heed.\n\nTafsir:\nIndeed God enjoins justice — that is affirmation of His Oneness or actually being fair and virtue performance of the religious obligations or that you should worship God as if you were able to see Him as reported in the hadīth; and giving to kinsfolk — He has singled it kinship out for mention by way of highlighting its importance — and He forbids lewdness fornication and abomination with regard to the stipulations of the Law abomination such as disbelief and acts of disobedience and aggression wrongdoing against people — He also singles this out for mention by way of showing its importance; just as He began with the mention of ‘lewdness’ in this way He admonishes you through commands and prohibitions so that you might remember that you might be admonished tadhakkarūna ‘you might remember’ the original tā’ of tatadhakkarūna has been assimilated with the dhāl. In the Mustadrak of al-Hākim al-Naysābūrī it is reported from Ibn Mas‘ūd that he said ‘This verse is the most comprehensive verse in the Qur’ān in terms of what is good and what is evil’.",
+          "type": "quran"
+        }
+      ],
+      "route": "both",
+      "success": true
+    }
+  },
+  {
+    "test_id": "I07",
+    "request": {
+      "question": "What does the Quran say about mercy?",
+      "source": "hadith",
+      "top_k": 2
+    },
+    "http_status": 200,
+    "latency_ms": 64.917,
+    "response": {
+      "answer": "### 1. Sahih Bukhari — Hadith 6547\n\n**Chapter:** To make the Heart Tender (Ar-Riqaq) - كتاب الرقاق\n\nNarrated Abu Huraira: I heard Allah's Apostle saying, Verily Allah created Mercy. The day He created it, He made it into one hundred parts. He withheld with Him ninety-nine parts, and sent its one part to all His creatures. Had the non-believer known of all the Mercy which is in the Hands of Allah, he would not lose hope of entering Paradise, and had the believer known of all the punishment which is present with Allah, he would not consider himself safe from the Hell-Fire.\"\n\n---\n\n### 2. Sunan Abi Da'ud — Hadith 4941\n\n**Chapter:** General Behavior (Kitab Al-Adab) - كتاب الأدب\n\nNarrated Abdullah ibn Amr ibn al-'As: The Prophet (ﷺ) said: The Compassionate One has mercy on those who are merciful. If you show mercy to those who are on the earth, He Who is in the heaven will show mercy to you.Musaddad did not say: The client of 'Adb Allah b. 'Amr. He said: The Prophet (ﷺ) said.",
+      "answer_sources": [
+        {
+          "distance": 0.48911309242248535,
+          "metadata": {
+            "chain_indx": "30367, 20185, 11209, 11168, 13",
+            "chapter": "To make the Heart Tender (Ar-Riqaq) - كتاب الرقاق",
+            "chapter_no": "81",
+            "hadith_id": "6336",
+            "hadith_no": "6547",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated Abu Huraira: I heard Allah's Apostle saying, Verily Allah created Mercy. The day He created it, He made it into one hundred parts. He withheld with Him ninety-nine parts, and sent its one part to all His creatures. Had the non-believer known of all the Mercy which is in the Hands of Allah, he would not lose hope of entering Paradise, and had the believer known of all the punishment which is present with Allah, he would not consider himself safe from the Hell-Fire.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.5028121471405029,
+          "metadata": {
+            "chain_indx": "30201, 20005, 11081",
+            "chapter": "General Behavior (Kitab Al-Adab) - كتاب الأدب",
+            "chapter_no": "43",
+            "hadith_id": "24943",
+            "hadith_no": "4941",
+            "source": "Sunan Abi Da'ud"
+          },
+          "text": "Narrated Abdullah ibn Amr ibn al-'As: The Prophet (ﷺ) said: The Compassionate One has mercy on those who are merciful. If you show mercy to those who are on the earth, He Who is in the heaven will show mercy to you.Musaddad did not say: The client of 'Adb Allah b. 'Amr. He said: The Prophet (ﷺ) said.",
+          "type": "hadith"
+        }
+      ],
+      "count": 2,
+      "engine": "retrieval_only",
+      "generation_enabled": false,
+      "hadith_count": 2,
+      "question": "What does the Quran say about mercy?",
+      "quran_count": 0,
+      "retrieved": [
+        {
+          "distance": 0.48911309242248535,
+          "metadata": {
+            "chain_indx": "30367, 20185, 11209, 11168, 13",
+            "chapter": "To make the Heart Tender (Ar-Riqaq) - كتاب الرقاق",
+            "chapter_no": "81",
+            "hadith_id": "6336",
+            "hadith_no": "6547",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated Abu Huraira: I heard Allah's Apostle saying, Verily Allah created Mercy. The day He created it, He made it into one hundred parts. He withheld with Him ninety-nine parts, and sent its one part to all His creatures. Had the non-believer known of all the Mercy which is in the Hands of Allah, he would not lose hope of entering Paradise, and had the believer known of all the punishment which is present with Allah, he would not consider himself safe from the Hell-Fire.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.5028121471405029,
+          "metadata": {
+            "chain_indx": "30201, 20005, 11081",
+            "chapter": "General Behavior (Kitab Al-Adab) - كتاب الأدب",
+            "chapter_no": "43",
+            "hadith_id": "24943",
+            "hadith_no": "4941",
+            "source": "Sunan Abi Da'ud"
+          },
+          "text": "Narrated Abdullah ibn Amr ibn al-'As: The Prophet (ﷺ) said: The Compassionate One has mercy on those who are merciful. If you show mercy to those who are on the earth, He Who is in the heaven will show mercy to you.Musaddad did not say: The client of 'Adb Allah b. 'Amr. He said: The Prophet (ﷺ) said.",
+          "type": "hadith"
+        }
+      ],
+      "route": "hadith",
+      "success": true
+    }
+  },
+  {
+    "test_id": "I08",
+    "request": {
+      "question": "Islamic references on generosity",
+      "source": "all",
+      "top_k": 2
+    },
+    "http_status": 200,
+    "latency_ms": 63.637,
+    "response": {
+      "answer": "### 1. Sahih Bukhari — Hadith 2591\n\n**Chapter:** Gifts - كتاب الهبة وفضلها والتحريض عليها\n\nNarrated Asma: Allah's Apostle said, \"Give (in charity) and do not give reluctantly lest Allah should give you in a limited amount; and do not withhold your money lest Allah should withhold it from you.\"\n\n---\n\n### 2. Sahih Muslim — Hadith 2409\n\n**Chapter:** The Book of Zakat - كتاب الزكاة\n\nAbu Huraira reported Allah's Apostle (may peace be upon him) as saying: A man expressed his intention to give charity, so he came out with charity and placed it in the hand of an adulteress. In the morning, the people were talking and saying: charity was given to an adulteress last night. He (the giver of Sadaqa) said: 0 Allah, to Thee be the praise-to an adulteress. He then again expressed his intention to give charity; so he went out with the charity and placed it in the hand of a rich person. In the morning the people were talking and saying: Charity was given to a rich person. He (the giver of charity) said: 0 Allah, to Thee be the praise-to a well-to-do person. He then expressed his intention to give charity, so he went out with charity and placed it in the hand of a thief. In the morning, the people were talking and saying: Charity was given to a thief. So (one of the persons) said: 0 Allah, to Thee be the praise (what a misfortune it is that charity has been given to) the adulteress, to a rich person. to a thief! There came (the angel to him) and he was told: Your charity has been accepted. As for the adulteress (the charity might become the means) whereby she might restrain herself from fornication. The rich man might perhaps learn a lesson and spend from what Allah has given him, and the thief might thereby refrain from committing theft.\n\n---\n\n### 3. Quran — Iron (57:18)\n\nQuran\n\nSurah: Iron\nSurah Number: 57\nAyah: 18\n\nVerse:\nLo! those who give alms, both men and women, and lend unto Allah a goodly loan, it will be doubled for them, and theirs will be a rich reward.\n\nTafsir:\nIndeed men who give voluntary alms al-mussaddiqīna derives from the infinitive al-tasadduq ‘to give voluntary alms’; the tā’ of the original mutasaddiqīna has been assimilated with the sād and women who give voluntary alms a variant reading for both has the softened form with a single sād musaddiqīna and musaddiqāti which derives from al-tasdīq ‘to affirm the truth of’ ‘to believe in’ and those of them who have lent God a goodly loan this refers back to both the men and women with the masculine plural of predominance; the supplementing of a verb aqradū ‘who lent’ to a noun of action al-mussaddiqāt at the point of the relative clause of the al- is because in that position it the noun functions as a verb; the mention of the ‘loan’ together with its qualification ‘goodly’ after the mention of ‘the giving of voluntary alms’ is intended to define it it will be multiplied yudā‘afu is also read as yuda‘‘afu namely their loan will multiplied for them and they will have a generous reward.",
+      "answer_sources": [
+        {
+          "distance": 0.34303414821624756,
+          "metadata": {
+            "chain_indx": "30359, 20331, 11065, 10526, 70",
+            "chapter": "Gifts - كتاب الهبة وفضلها والتحريض عليها",
+            "chapter_no": "51",
+            "hadith_id": "2492",
+            "hadith_no": "2591",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated Asma: Allah's Apostle said, \"Give (in charity) and do not give reluctantly lest Allah should give you in a limited amount; and do not withhold your money lest Allah should withhold it from you.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.35898277163505554,
+          "metadata": {
+            "chain_indx": "30547, 20421, 11106, 11061, 11197, 13",
+            "chapter": "The Book of Zakat - كتاب الزكاة",
+            "chapter_no": "13",
+            "hadith_id": "12371",
+            "hadith_no": "2409",
+            "source": "Sahih Muslim"
+          },
+          "text": "Abu Huraira reported Allah's Apostle (may peace be upon him) as saying: A man expressed his intention to give charity, so he came out with charity and placed it in the hand of an adulteress. In the morning, the people were talking and saying: charity was given to an adulteress last night. He (the giver of Sadaqa) said: 0 Allah, to Thee be the praise-to an adulteress. He then again expressed his intention to give charity; so he went out with the charity and placed it in the hand of a rich person. In the morning the people were talking and saying: Charity was given to a rich person. He (the giver of charity) said: 0 Allah, to Thee be the praise-to a well-to-do person. He then expressed his intention to give charity, so he went out with charity and placed it in the hand of a thief. In the morning, the people were talking and saying: Charity was given to a thief. So (one of the persons) said: 0 Allah, to Thee be the praise (what a misfortune it is that charity has been given to) the adulteress, to a rich person. to a thief! There came (the angel to him) and he was told: Your charity has been accepted. As for the adulteress (the charity might become the means) whereby she might restrain herself from fornication. The rich man might perhaps learn a lesson and spend from what Allah has given him, and the thief might thereby refrain from committing theft.",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.4286196827888489,
+          "metadata": {
+            "ayah": "18",
+            "surah": "57",
+            "surah_name": "Iron",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Iron\nSurah Number: 57\nAyah: 18\n\nVerse:\nLo! those who give alms, both men and women, and lend unto Allah a goodly loan, it will be doubled for them, and theirs will be a rich reward.\n\nTafsir:\nIndeed men who give voluntary alms al-mussaddiqīna derives from the infinitive al-tasadduq ‘to give voluntary alms’; the tā’ of the original mutasaddiqīna has been assimilated with the sād and women who give voluntary alms a variant reading for both has the softened form with a single sād musaddiqīna and musaddiqāti which derives from al-tasdīq ‘to affirm the truth of’ ‘to believe in’ and those of them who have lent God a goodly loan this refers back to both the men and women with the masculine plural of predominance; the supplementing of a verb aqradū ‘who lent’ to a noun of action al-mussaddiqāt at the point of the relative clause of the al- is because in that position it the noun functions as a verb; the mention of the ‘loan’ together with its qualification ‘goodly’ after the mention of ‘the giving of voluntary alms’ is intended to define it it will be multiplied yudā‘afu is also read as yuda‘‘afu namely their loan will multiplied for them and they will have a generous reward.",
+          "type": "quran"
+        }
+      ],
+      "count": 4,
+      "engine": "retrieval_only",
+      "generation_enabled": false,
+      "hadith_count": 2,
+      "question": "Islamic references on generosity",
+      "quran_count": 2,
+      "retrieved": [
+        {
+          "distance": 0.34303414821624756,
+          "metadata": {
+            "chain_indx": "30359, 20331, 11065, 10526, 70",
+            "chapter": "Gifts - كتاب الهبة وفضلها والتحريض عليها",
+            "chapter_no": "51",
+            "hadith_id": "2492",
+            "hadith_no": "2591",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated Asma: Allah's Apostle said, \"Give (in charity) and do not give reluctantly lest Allah should give you in a limited amount; and do not withhold your money lest Allah should withhold it from you.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.35898277163505554,
+          "metadata": {
+            "chain_indx": "30547, 20421, 11106, 11061, 11197, 13",
+            "chapter": "The Book of Zakat - كتاب الزكاة",
+            "chapter_no": "13",
+            "hadith_id": "12371",
+            "hadith_no": "2409",
+            "source": "Sahih Muslim"
+          },
+          "text": "Abu Huraira reported Allah's Apostle (may peace be upon him) as saying: A man expressed his intention to give charity, so he came out with charity and placed it in the hand of an adulteress. In the morning, the people were talking and saying: charity was given to an adulteress last night. He (the giver of Sadaqa) said: 0 Allah, to Thee be the praise-to an adulteress. He then again expressed his intention to give charity; so he went out with the charity and placed it in the hand of a rich person. In the morning the people were talking and saying: Charity was given to a rich person. He (the giver of charity) said: 0 Allah, to Thee be the praise-to a well-to-do person. He then expressed his intention to give charity, so he went out with charity and placed it in the hand of a thief. In the morning, the people were talking and saying: Charity was given to a thief. So (one of the persons) said: 0 Allah, to Thee be the praise (what a misfortune it is that charity has been given to) the adulteress, to a rich person. to a thief! There came (the angel to him) and he was told: Your charity has been accepted. As for the adulteress (the charity might become the means) whereby she might restrain herself from fornication. The rich man might perhaps learn a lesson and spend from what Allah has given him, and the thief might thereby refrain from committing theft.",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.4286196827888489,
+          "metadata": {
+            "ayah": "18",
+            "surah": "57",
+            "surah_name": "Iron",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Iron\nSurah Number: 57\nAyah: 18\n\nVerse:\nLo! those who give alms, both men and women, and lend unto Allah a goodly loan, it will be doubled for them, and theirs will be a rich reward.\n\nTafsir:\nIndeed men who give voluntary alms al-mussaddiqīna derives from the infinitive al-tasadduq ‘to give voluntary alms’; the tā’ of the original mutasaddiqīna has been assimilated with the sād and women who give voluntary alms a variant reading for both has the softened form with a single sād musaddiqīna and musaddiqāti which derives from al-tasdīq ‘to affirm the truth of’ ‘to believe in’ and those of them who have lent God a goodly loan this refers back to both the men and women with the masculine plural of predominance; the supplementing of a verb aqradū ‘who lent’ to a noun of action al-mussaddiqāt at the point of the relative clause of the al- is because in that position it the noun functions as a verb; the mention of the ‘loan’ together with its qualification ‘goodly’ after the mention of ‘the giving of voluntary alms’ is intended to define it it will be multiplied yudā‘afu is also read as yuda‘‘afu namely their loan will multiplied for them and they will have a generous reward.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.4454711973667145,
+          "metadata": {
+            "ayah": "39",
+            "surah": "30",
+            "surah_name": "The Romans",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Romans\nSurah Number: 30\nAyah: 39\n\nVerse:\nThat which ye give in usury in order that it may increase on (other) people’s property hath no increase with Allah; but that which ye give in charity, seeking Allah’s Countenance, hath increase manifold.\n\nTafsir:\nAnd what you give in usury — such as when something is given as a gift or a present for the purpose of demanding more in return; it the practice of usury ribā is referred to by the same noun denoting that illicit ‘extra’ ziyāda requested in the financial transaction — that it may increase the wealth of the people giving it does not increase with God — there is no reward in it for those who give it. But what you give as alms zakāt as voluntary alms sadaqa seeking thereby God’s Countenance such of you who do so — they are the receivers of manifold increase in their reward for what they sought there is here a shift of address away from the second person.",
+          "type": "quran"
+        }
+      ],
+      "route": "both",
+      "success": true
+    }
+  },
+  {
+    "test_id": "I09",
+    "request": {
+      "question": "Quran about forgiveness",
+      "source": "quran",
+      "top_k": 0
+    },
+    "http_status": 200,
+    "latency_ms": 56.602,
+    "response": {
+      "answer": "### 1. Quran — The Story (28:16)\n\nQuran\n\nSurah: The Story\nSurah Number: 28\nAyah: 16\n\nVerse:\nHe said: My Lord! Lo! I have wronged my soul, so forgive me. Then He forgave him. Lo! He is the Forgiving, the Merciful.\n\nTafsir:\nHe said remorsefully ‘My Lord I have indeed wronged myself by killing him so forgive me!’ So He forgave him. Truly He is the Forgiving the Merciful that is to say the One Who has always possessed and will always possess these two attributes.",
+      "answer_sources": [
+        {
+          "distance": 0.32479244470596313,
+          "metadata": {
+            "ayah": "16",
+            "surah": "28",
+            "surah_name": "The Story",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Story\nSurah Number: 28\nAyah: 16\n\nVerse:\nHe said: My Lord! Lo! I have wronged my soul, so forgive me. Then He forgave him. Lo! He is the Forgiving, the Merciful.\n\nTafsir:\nHe said remorsefully ‘My Lord I have indeed wronged myself by killing him so forgive me!’ So He forgave him. Truly He is the Forgiving the Merciful that is to say the One Who has always possessed and will always possess these two attributes.",
+          "type": "quran"
+        }
+      ],
+      "count": 1,
+      "engine": "retrieval_only",
+      "generation_enabled": false,
+      "hadith_count": 0,
+      "question": "Quran about forgiveness",
+      "quran_count": 1,
+      "retrieved": [
+        {
+          "distance": 0.32479244470596313,
+          "metadata": {
+            "ayah": "16",
+            "surah": "28",
+            "surah_name": "The Story",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Story\nSurah Number: 28\nAyah: 16\n\nVerse:\nHe said: My Lord! Lo! I have wronged my soul, so forgive me. Then He forgave him. Lo! He is the Forgiving, the Merciful.\n\nTafsir:\nHe said remorsefully ‘My Lord I have indeed wronged myself by killing him so forgive me!’ So He forgave him. Truly He is the Forgiving the Merciful that is to say the One Who has always possessed and will always possess these two attributes.",
+          "type": "quran"
+        }
+      ],
+      "route": "quran",
+      "success": true
+    }
+  },
+  {
+    "test_id": "I10",
+    "request": {
+      "question": "Quran about forgiveness",
+      "source": "quran",
+      "top_k": 100
+    },
+    "http_status": 200,
+    "latency_ms": 71.395,
+    "response": {
+      "answer": "### 1. Quran — The Story (28:16)\n\nQuran\n\nSurah: The Story\nSurah Number: 28\nAyah: 16\n\nVerse:\nHe said: My Lord! Lo! I have wronged my soul, so forgive me. Then He forgave him. Lo! He is the Forgiving, the Merciful.\n\nTafsir:\nHe said remorsefully ‘My Lord I have indeed wronged myself by killing him so forgive me!’ So He forgave him. Truly He is the Forgiving the Merciful that is to say the One Who has always possessed and will always possess these two attributes.\n\n---\n\n### 2. Quran — Light (24:5)\n\nQuran\n\nSurah: Light\nSurah Number: 24\nAyah: 5\n\nVerse:\nSave those who afterward repent and make amends. (For such) lo! Allah is Forgiving, Merciful.\n\nTafsir:\nexcept those who repent thereafter and make amends in their deeds for God is indeed Forgiving of their unsubstantiated accusations Merciful to them in inspiring them to make repentance whereby their immorality is curbed and their testimony becomes once again acceptable — some say however that it can never be accepted thereafter if the proviso is taken to refer to the last clause.\n\n---\n\n### 3. Quran — Repentance (9:80)\n\nQuran\n\nSurah: Repentance\nSurah Number: 9\nAyah: 80\n\nVerse:\nAsk forgiveness for them (O Muhammad), or ask not forgiveness for them; though thou ask forgiveness for them seventy times Allah will not forgive them. That is because they disbelieved in Allah and His messenger, and Allah guideth not wrongdoing folk.\n\nTafsir:\nAsk forgiveness for them O Muhammad (s) or do not ask forgiveness for them this leaves the choice of asking forgiveness or refraining up to him; the Prophet s said ‘I have been given the choice and I made it’ meaning the choice to ask forgiveness as reported by al-Bukhārī. If you ask forgiveness for them seventy times God will not forgive them it is said that the ‘seventy’ is intended to express by hyperbole a great frequency of asking forgiveness. In the Sahīh of al-Bukhārī there is a hadīth which states ‘If I was sure that were I to ask more than seventy times God would forgive them I would have done so’. It is also said however that the very number seventy is actually meant on account of this other hadīth of his ‘I shall ask more than seventy times’ whereupon it was made clear to him the Prophet that the matter regarding forgiveness had been concluded by the verse Q. 636 Alike it will be regarding them whether you ask forgiveness for them or you do not ask forgiveness for them God will not forgive them; that is because they disbelieved in God and His Messenger; and God does not guide the wicked folk.",
+      "answer_sources": [
+        {
+          "distance": 0.32479244470596313,
+          "metadata": {
+            "ayah": "16",
+            "surah": "28",
+            "surah_name": "The Story",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Story\nSurah Number: 28\nAyah: 16\n\nVerse:\nHe said: My Lord! Lo! I have wronged my soul, so forgive me. Then He forgave him. Lo! He is the Forgiving, the Merciful.\n\nTafsir:\nHe said remorsefully ‘My Lord I have indeed wronged myself by killing him so forgive me!’ So He forgave him. Truly He is the Forgiving the Merciful that is to say the One Who has always possessed and will always possess these two attributes.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.3509366810321808,
+          "metadata": {
+            "ayah": "5",
+            "surah": "24",
+            "surah_name": "Light",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Light\nSurah Number: 24\nAyah: 5\n\nVerse:\nSave those who afterward repent and make amends. (For such) lo! Allah is Forgiving, Merciful.\n\nTafsir:\nexcept those who repent thereafter and make amends in their deeds for God is indeed Forgiving of their unsubstantiated accusations Merciful to them in inspiring them to make repentance whereby their immorality is curbed and their testimony becomes once again acceptable — some say however that it can never be accepted thereafter if the proviso is taken to refer to the last clause.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.36975085735321045,
+          "metadata": {
+            "ayah": "80",
+            "surah": "9",
+            "surah_name": "Repentance",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Repentance\nSurah Number: 9\nAyah: 80\n\nVerse:\nAsk forgiveness for them (O Muhammad), or ask not forgiveness for them; though thou ask forgiveness for them seventy times Allah will not forgive them. That is because they disbelieved in Allah and His messenger, and Allah guideth not wrongdoing folk.\n\nTafsir:\nAsk forgiveness for them O Muhammad (s) or do not ask forgiveness for them this leaves the choice of asking forgiveness or refraining up to him; the Prophet s said ‘I have been given the choice and I made it’ meaning the choice to ask forgiveness as reported by al-Bukhārī. If you ask forgiveness for them seventy times God will not forgive them it is said that the ‘seventy’ is intended to express by hyperbole a great frequency of asking forgiveness. In the Sahīh of al-Bukhārī there is a hadīth which states ‘If I was sure that were I to ask more than seventy times God would forgive them I would have done so’. It is also said however that the very number seventy is actually meant on account of this other hadīth of his ‘I shall ask more than seventy times’ whereupon it was made clear to him the Prophet that the matter regarding forgiveness had been concluded by the verse Q. 636 Alike it will be regarding them whether you ask forgiveness for them or you do not ask forgiveness for them God will not forgive them; that is because they disbelieved in God and His Messenger; and God does not guide the wicked folk.",
+          "type": "quran"
+        }
+      ],
+      "count": 20,
+      "engine": "retrieval_only",
+      "generation_enabled": false,
+      "hadith_count": 0,
+      "question": "Quran about forgiveness",
+      "quran_count": 20,
+      "retrieved": [
+        {
+          "distance": 0.32479244470596313,
+          "metadata": {
+            "ayah": "16",
+            "surah": "28",
+            "surah_name": "The Story",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Story\nSurah Number: 28\nAyah: 16\n\nVerse:\nHe said: My Lord! Lo! I have wronged my soul, so forgive me. Then He forgave him. Lo! He is the Forgiving, the Merciful.\n\nTafsir:\nHe said remorsefully ‘My Lord I have indeed wronged myself by killing him so forgive me!’ So He forgave him. Truly He is the Forgiving the Merciful that is to say the One Who has always possessed and will always possess these two attributes.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.3509366810321808,
+          "metadata": {
+            "ayah": "5",
+            "surah": "24",
+            "surah_name": "Light",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Light\nSurah Number: 24\nAyah: 5\n\nVerse:\nSave those who afterward repent and make amends. (For such) lo! Allah is Forgiving, Merciful.\n\nTafsir:\nexcept those who repent thereafter and make amends in their deeds for God is indeed Forgiving of their unsubstantiated accusations Merciful to them in inspiring them to make repentance whereby their immorality is curbed and their testimony becomes once again acceptable — some say however that it can never be accepted thereafter if the proviso is taken to refer to the last clause.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.36975085735321045,
+          "metadata": {
+            "ayah": "80",
+            "surah": "9",
+            "surah_name": "Repentance",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Repentance\nSurah Number: 9\nAyah: 80\n\nVerse:\nAsk forgiveness for them (O Muhammad), or ask not forgiveness for them; though thou ask forgiveness for them seventy times Allah will not forgive them. That is because they disbelieved in Allah and His messenger, and Allah guideth not wrongdoing folk.\n\nTafsir:\nAsk forgiveness for them O Muhammad (s) or do not ask forgiveness for them this leaves the choice of asking forgiveness or refraining up to him; the Prophet s said ‘I have been given the choice and I made it’ meaning the choice to ask forgiveness as reported by al-Bukhārī. If you ask forgiveness for them seventy times God will not forgive them it is said that the ‘seventy’ is intended to express by hyperbole a great frequency of asking forgiveness. In the Sahīh of al-Bukhārī there is a hadīth which states ‘If I was sure that were I to ask more than seventy times God would forgive them I would have done so’. It is also said however that the very number seventy is actually meant on account of this other hadīth of his ‘I shall ask more than seventy times’ whereupon it was made clear to him the Prophet that the matter regarding forgiveness had been concluded by the verse Q. 636 Alike it will be regarding them whether you ask forgiveness for them or you do not ask forgiveness for them God will not forgive them; that is because they disbelieved in God and His Messenger; and God does not guide the wicked folk.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.37708210945129395,
+          "metadata": {
+            "ayah": "66",
+            "surah": "9",
+            "surah_name": "Repentance",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Repentance\nSurah Number: 9\nAyah: 66\n\nVerse:\nMake no excuse. Ye have disbelieved after your (confession of) belief. If We forgive a party of you, a party of you We shall punish because they have been guilty.\n\nTafsir:\nMake no excuses for that. You have disbelieved after believing that is your disbelief has become manifest even as you have manifested belief. If We forgive read passive yu‘fa ‘it is forgiven’ or active first person plural na‘fu ‘We forgive’ a party of you because of its sincerity and its repentance as in the case of Jahsh b. Humayyir We will chastise read either passive tu‘adhdhab ‘it shall be chastised’ or nu‘adhdhib another party because they were sinners’ persisting in hypocrisy and mockery.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.3770979940891266,
+          "metadata": {
+            "ayah": "82",
+            "surah": "20",
+            "surah_name": "Tâ Hâ",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Tâ Hâ\nSurah Number: 20\nAyah: 82\n\nVerse:\nAnd lo! verily I am Forgiving toward him who repenteth and believeth and doeth good, and afterward walketh aright.\n\nTafsir:\nAnd indeed I am Forgiving toward him who repents from ascribing partners to God and believes affirms God’s Oneness and acts righteously is sincere in performing the obligatory and the supererogatory deeds and then follows guidance’ by adhering to what has been mentioned up to his death.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.37888801097869873,
+          "metadata": {
+            "ayah": "22",
+            "surah": "24",
+            "surah_name": "Light",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Light\nSurah Number: 24\nAyah: 22\n\nVerse:\nAnd let not those who possess dignity and ease among you swear not to give to the near of kin and to the needy, and to fugitives for the cause of Allah. Let them forgive and show indulgence. Yearn ye not that Allah may forgive you ? Allah is Forgiving, Merciful.\n\nTafsir:\nAnd do not let those of you who possess bounty the wealthy and the affluent swear not to give to the near of kin and the poor and those who emigrate in the way of God — this was revealed regarding Abū Bakr who swore to provide no more for Mistah his maternal cousin a destitute Emigrant who had fought at the battle of Badr because of his involvement in the calumny when thitherto he had provided for him. And it was revealed also regarding certain Companions who swore not to give voluntary alms to those who had participated in spreading the calumny in any way. Let them forgive and excuse them in this matter. Do you not love that God should forgive you? And God is Forgiving Merciful to believers. Abū Bakr said ‘Indeed. I would love that God forgive me’ and he restored thereafter to Mistah what he used to expend on him.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.37905099987983704,
+          "metadata": {
+            "ayah": "17",
+            "surah": "4",
+            "surah_name": "Women",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Women\nSurah Number: 4\nAyah: 17\n\nVerse:\nForgiveness is only incumbent on Allah toward those who do evil in ignorance (and) then turn quickly (in repentance) to Allah. These are they toward whom Allah relenteth. Allah is ever Knower, Wise.\n\nTafsir:\nThe repentance that God accepts that is the one which He has prescribed for Himself to accept out of His bounty is only of those who do evil an act of disobedience in ignorance bi-jahālatin a circumstantial qualifier in other words ‘they are ignorant’ while they are disobeying their Lord; then repent shortly thereafter before the last gasps of death; God will relent to those He will accept their repentance. And God is ever Knowing of His creatures Wise in what He does with them.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.3872701823711395,
+          "metadata": {
+            "ayah": "89",
+            "surah": "3",
+            "surah_name": "The Family of 'Imrân",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Family of 'Imrân\nSurah Number: 3\nAyah: 89\n\nVerse:\nSave those who afterward repent and do right. Lo! Allah is Forgiving, Merciful.\n\nTafsir:\nBut those who repent thereafter and make amends in their actions then truly God is Forgiving Merciful to them.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.39001691341400146,
+          "metadata": {
+            "ayah": "110",
+            "surah": "4",
+            "surah_name": "Women",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Women\nSurah Number: 4\nAyah: 110\n\nVerse:\nYet whoso doeth evil or wrongeth his own soul, then seeketh pardon of Allah, will find Allah Forgiving, Merciful.\n\nTafsir:\nWhoever does evil commits a sin by which another is harmed as when Tu‘ma falsely accused the Jew or wrongs himself committing a sin the consequences of which are limited to him and then prays for God’s forgiveness for it that is to say and then he repents he shall find God is Forgiving Merciful to him.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.4024863541126251,
+          "metadata": {
+            "ayah": "106",
+            "surah": "4",
+            "surah_name": "Women",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Women\nSurah Number: 4\nAyah: 106\n\nVerse:\nAnd seek forgiveness of Allah. Lo! Allah is ever Forgiving, Merciful.\n\nTafsir:\nAnd pray for forgiveness from God for that which you considered doing; surely God is ever Forgiving Merciful.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.40421655774116516,
+          "metadata": {
+            "ayah": "11",
+            "surah": "27",
+            "surah_name": "The Ant",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Ant\nSurah Number: 27\nAyah: 11\n\nVerse:\nSave him who hath done wrong and afterward hath changed evil for good. And lo! I am Forgiving, Merciful.\n\nTafsir:\nexcept him who has wronged his soul but then changed his wrong for good — he then performs good deeds — after having done evil in other words he has repented then truly I am Forgiving Merciful I will accept his repentance and forgive him.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.40442293882369995,
+          "metadata": {
+            "ayah": "15",
+            "surah": "9",
+            "surah_name": "Repentance",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Repentance\nSurah Number: 9\nAyah: 15\n\nVerse:\nAnd He will remove the anger of their hearts. Allah relenteth toward whom He will. Allah is Knower, Wise.\n\nTafsir:\nAnd He will remove the rage the grief in their hearts. God turns in forgiveness to whomever He will when they return to Islam as in the case of Abū Sufyān. And God is Knowing Wise.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.40494653582572937,
+          "metadata": {
+            "ayah": "114",
+            "surah": "9",
+            "surah_name": "Repentance",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Repentance\nSurah Number: 9\nAyah: 114\n\nVerse:\nThe prayer of Abraham for the forgiveness of his father was only because of a promise he had promised him, but when it had become clear unto him that he (his father) was an enemy to Allah he (Abraham) disowned him. Lo! Abraham was soft of heart, long-suffering.\n\nTafsir:\nAbraham’s prayer for the forgiveness of his father was only because of a promise he had made to him when he said to him I will ask my Lord forgiveness for you Q. 1947 in the hope that he would submit to God; but when it became clear to him that he was an enemy of God upon his death as an disbeliever he declared himself innocent of him and refrained from asking forgiveness for him; truly Abraham was soft of heart making frequent entreaty and supplication to God forbearing enduring harm patiently.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.40524792671203613,
+          "metadata": {
+            "ayah": "24",
+            "surah": "33",
+            "surah_name": "The Clans",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Clans\nSurah Number: 33\nAyah: 24\n\nVerse:\nThat Allah may reward the true men for their truth, and punish the hypocrites if He will, or relent toward them (if He will). Lo! Allah is Forgiving, Merciful.\n\nTafsir:\nthat God may reward the truthful for their truthfulness and chastise the hypocrites if He will by causing them to die in a state of hypocrisy or relent to them. Surely God is Forgiving to he who repents Merciful to him.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.4067723751068115,
+          "metadata": {
+            "ayah": "10",
+            "surah": "71",
+            "surah_name": "Noah",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Noah\nSurah Number: 71\nAyah: 10\n\nVerse:\nAnd I have said: Seek pardon of your Lord. Lo! He was ever Forgiving.\n\nTafsir:\nsaying “Ask your Lord for forgiveness from idolatry. Assuredly He is ever Forgiving.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.41108396649360657,
+          "metadata": {
+            "ayah": "102",
+            "surah": "9",
+            "surah_name": "Repentance",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Repentance\nSurah Number: 9\nAyah: 102\n\nVerse:\nAnd (there are) others who have acknowledged their faults. They mixed a righteous action with another that was bad. It may be that Allah will relent toward them. Lo! Allah is Forgiving, Merciful.\n\nTafsir:\nAnd there are others ākharūn is the subject another folk who have confessed their sins for having stayed behind i‘tarafū bi-dhunūbihim is an adjectival qualification of it the subject and the predicate is the following khalatū ‘amalan sālihan they have mixed a righteous deed that is their former participation in the struggle or the their confession of their sins or otherwise with another that was bad which is their having stayed behind. It may be that God will relent to them. Truly God is Forgiving Merciful this was revealed regarding Abū Lubāba and a group of men who tied themselves to the walls of the mosque after they heard what had been revealed regarding those who stayed behind; they swore that only the Prophet s would untie them which he did when this verse was revealed.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.4129157066345215,
+          "metadata": {
+            "ayah": "135",
+            "surah": "3",
+            "surah_name": "The Family of 'Imrân",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Family of 'Imrân\nSurah Number: 3\nAyah: 135\n\nVerse:\nAnd those who, when they do an evil thing or wrong themselves, remember Allah and implore forgiveness for their sins - Who forgiveth sins save Allah only ? - and will not knowingly repeat (the wrong) they did.\n\nTafsir:\nAnd who when they commit an indecency a despicable sin such as adultery or wrong themselves with less than that such as a kiss remember God that is to say His threat of punishment and pray forgiveness for their sins — and who that is none shall forgive sins but God? — and who do not persist persevere in what they did but have desisted from it knowing that what they did was sinful.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.4133816361427307,
+          "metadata": {
+            "ayah": "119",
+            "surah": "16",
+            "surah_name": "The Bee",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Bee\nSurah Number: 16\nAyah: 119\n\nVerse:\nThen lo! thy Lord - for those who do evil in ignorance and afterward repent and amend - lo! (for them) thy Lord is afterward indeed Forgiving, Merciful.\n\nTafsir:\nThen indeed your Lord — to those who did evil associating others with God out of ignorance and then repented returned to God’s way after that and made amends in their actions — indeed your Lord after that that is after that ignorance or that repentance is Forgiving of them Merciful to them.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.4179573059082031,
+          "metadata": {
+            "ayah": "4",
+            "surah": "71",
+            "surah_name": "Noah",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Noah\nSurah Number: 71\nAyah: 4\n\nVerse:\nThat He may forgive you somewhat of your sins and respite you to an appointed term. Lo! the term of Allah, when it cometh, cannot be delayed, if ye but knew.\n\nTafsir:\nthat He may forgive you some of your sins min dhunūbikum ‘some of your sins’ min may be taken as extra because submission to God islām expunges everything of sin that was committed previous to it; or it min may be understood as partitive to point out that which is due to those who were already God’s servants and defer you without chastising you until an appointed term the term for death. Indeed when God’s term for your chastisement — should you not believe — comes it cannot be deferred if only you knew’ this you would believe.",
+          "type": "quran"
+        },
+        {
+          "distance": 0.4180071949958801,
+          "metadata": {
+            "ayah": "52",
+            "surah": "2",
+            "surah_name": "The Cow",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Cow\nSurah Number: 2\nAyah: 52\n\nVerse:\nThen, even after that, We pardoned you in order that ye might give thanks.\n\nTafsir:\nThen We pardoned you erasing your sins after that act of worship so that you might be thankful for Our favour upon you.",
+          "type": "quran"
+        }
+      ],
+      "route": "quran",
+      "success": true
+    }
+  },
+  {
+    "test_id": "I11",
+    "request": {
+      "question": "   ",
+      "source": "both",
+      "top_k": 5
+    },
+    "http_status": 400,
+    "latency_ms": 2.526,
+    "response": {
+      "error": "Question parameter is required.",
+      "success": false
+    }
+  },
+  {
+    "test_id": "I12",
+    "request": {
+      "question": "Patience",
+      "source": "invalid",
+      "top_k": 5
+    },
+    "http_status": 400,
+    "latency_ms": 2.117,
+    "response": {
+      "error": "source must be one of: auto, quran, hadith, both, all.",
+      "success": false
+    }
+  },
+  {
+    "test_id": "I13",
+    "request": {
+      "question": "Patience",
+      "source": "quran",
+      "top_k": "not-a-number"
+    },
+    "http_status": 400,
+    "latency_ms": 2.023,
+    "response": {
+      "error": "top_k must be an integer.",
+      "success": false
+    }
+  },
+  {
+    "test_id": "I14",
+    "request": {},
+    "http_status": 400,
+    "latency_ms": 1.749,
+    "response": {
+      "error": "Question parameter is required.",
+      "success": false
+    }
+  },
+  {
+    "test_id": "I15",
+    "request": {
+      "question": "Give me one Hadith about intentions",
+      "source": "hadith"
+    },
+    "http_status": 200,
+    "latency_ms": 66.831,
+    "response": {
+      "answer": "### 1. Jami' al-Tirmidhi — Hadith 1647\n\n**Chapter:** The Book on Virtues of Jihad - كتاب فضائل الجهاد عن رسول الله صلى الله عليه وسلم\n\nNarrated 'Umar bin Al-Khattab: That the Messenger of Allah (ﷺ) said: \"Deeds are but with intentions, and for the man is only what he intended. So one whose emigration was to Allah and His Messenger, then his emigration was to Allah and His Messenger. And one whose emigration was to the world, to attain some of it, or woman, to marry her, then his emigration was to what he emigrated.[Abu 'Eisa said:] This Hadith is Hasan Sahih. Malik bin Anas, Sufyan Ath-Thawri and more than one of the A'immah narrated this Hadith from Yahya bin Sa'eed. And we do not know of it except as a narration from Yahya bin Sa'eed Al-Ansari. 'Abdur Rahman bin Mahdi said: \"It is necessary that we put this Hadith in every chapter.\"\n\n---\n\n### 2. Sahih Bukhari — Hadith 2529\n\n**Chapter:** Manumission of Slaves - كتاب العتق\n\nNarrated `Umar bin Al-Khattab: The Prophet said, \"The (reward of) deeds depend on intentions, and every person will get the reward according to what he intends. So, whoever migrated for Allah and His Apostle, then his migration will be for Allah and His Apostle, and whoever migrated for worldly benefits or for marrying a woman, then his migration will be for what he migrated for.\" (See Hadith No. 1, Vol. 1)\n\n---\n\n### 3. Sunan an-Nasa'i — Hadith 75\n\n**Chapter:** The Book of Purification - كتاب الطهارة\n\nIt was narrated that 'Umar bin Al-Khattab (may Allah be pleased with him) said: \"The Messenger of Allah said: 'Actions are only done with intentions, and every man shall have what he intended. Thus he whose emigration was for Allah and His Messenger, his emigration was for Allah and His Messenger, and he whose emigration was to achieve some worldly benefit or to take some woman in marriage, his emigration was for that which he intended.\"",
+      "answer_sources": [
+        {
+          "distance": 0.43504446744918823,
+          "metadata": {
+            "chain_indx": "30170, 20259, 11062, 11213, 3",
+            "chapter": "The Book on Virtues of Jihad - كتاب فضائل الجهاد عن رسول الله صلى الله عليه وسلم",
+            "chapter_no": "22",
+            "hadith_id": "31704",
+            "hadith_no": "1647",
+            "source": "Jami' al-Tirmidhi"
+          },
+          "text": "Narrated 'Umar bin Al-Khattab: That the Messenger of Allah (ﷺ) said: \"Deeds are but with intentions, and for the man is only what he intended. So one whose emigration was to Allah and His Messenger, then his emigration was to Allah and His Messenger. And one whose emigration was to the world, to attain some of it, or woman, to marry her, then his emigration was to what he emigrated.[Abu 'Eisa said:] This Hadith is Hasan Sahih. Malik bin Anas, Sufyan Ath-Thawri and more than one of the A'immah narrated this Hadith from Yahya bin Sa'eed. And we do not know of it except as a narration from Yahya bin Sa'eed Al-Ansari. 'Abdur Rahman bin Mahdi said: \"It is necessary that we put this Hadith in every chapter.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.46126997470855713,
+          "metadata": {
+            "chain_indx": "28531, 20012, 11062, 11213, 11042, 3",
+            "chapter": "Manumission of Slaves - كتاب العتق",
+            "chapter_no": "49",
+            "hadith_id": "2433",
+            "hadith_no": "2529",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated `Umar bin Al-Khattab: The Prophet said, \"The (reward of) deeds depend on intentions, and every person will get the reward according to what he intends. So, whoever migrated for Allah and His Apostle, then his migration will be for Allah and His Apostle, and whoever migrated for worldly benefits or for marrying a woman, then his migration will be for what he migrated for.\" (See Hadith No. 1, Vol. 1)",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.48221927881240845,
+          "metadata": {
+            "chain_indx": "30459, 20022, 36017, 30234, 20001, 11062, 11213, 3",
+            "chapter": "The Book of Purification - كتاب الطهارة",
+            "chapter_no": "1",
+            "hadith_id": "40075",
+            "hadith_no": "75",
+            "source": "Sunan an-Nasa'i"
+          },
+          "text": "It was narrated that 'Umar bin Al-Khattab (may Allah be pleased with him) said: \"The Messenger of Allah said: 'Actions are only done with intentions, and every man shall have what he intended. Thus he whose emigration was for Allah and His Messenger, his emigration was for Allah and His Messenger, and he whose emigration was to achieve some worldly benefit or to take some woman in marriage, his emigration was for that which he intended.\"",
+          "type": "hadith"
+        }
+      ],
+      "count": 5,
+      "engine": "retrieval_only",
+      "generation_enabled": false,
+      "hadith_count": 5,
+      "question": "Give me one Hadith about intentions",
+      "quran_count": 0,
+      "retrieved": [
+        {
+          "distance": 0.43504446744918823,
+          "metadata": {
+            "chain_indx": "30170, 20259, 11062, 11213, 3",
+            "chapter": "The Book on Virtues of Jihad - كتاب فضائل الجهاد عن رسول الله صلى الله عليه وسلم",
+            "chapter_no": "22",
+            "hadith_id": "31704",
+            "hadith_no": "1647",
+            "source": "Jami' al-Tirmidhi"
+          },
+          "text": "Narrated 'Umar bin Al-Khattab: That the Messenger of Allah (ﷺ) said: \"Deeds are but with intentions, and for the man is only what he intended. So one whose emigration was to Allah and His Messenger, then his emigration was to Allah and His Messenger. And one whose emigration was to the world, to attain some of it, or woman, to marry her, then his emigration was to what he emigrated.[Abu 'Eisa said:] This Hadith is Hasan Sahih. Malik bin Anas, Sufyan Ath-Thawri and more than one of the A'immah narrated this Hadith from Yahya bin Sa'eed. And we do not know of it except as a narration from Yahya bin Sa'eed Al-Ansari. 'Abdur Rahman bin Mahdi said: \"It is necessary that we put this Hadith in every chapter.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.46126997470855713,
+          "metadata": {
+            "chain_indx": "28531, 20012, 11062, 11213, 11042, 3",
+            "chapter": "Manumission of Slaves - كتاب العتق",
+            "chapter_no": "49",
+            "hadith_id": "2433",
+            "hadith_no": "2529",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated `Umar bin Al-Khattab: The Prophet said, \"The (reward of) deeds depend on intentions, and every person will get the reward according to what he intends. So, whoever migrated for Allah and His Apostle, then his migration will be for Allah and His Apostle, and whoever migrated for worldly benefits or for marrying a woman, then his migration will be for what he migrated for.\" (See Hadith No. 1, Vol. 1)",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.48221927881240845,
+          "metadata": {
+            "chain_indx": "30459, 20022, 36017, 30234, 20001, 11062, 11213, 3",
+            "chapter": "The Book of Purification - كتاب الطهارة",
+            "chapter_no": "1",
+            "hadith_id": "40075",
+            "hadith_no": "75",
+            "source": "Sunan an-Nasa'i"
+          },
+          "text": "It was narrated that 'Umar bin Al-Khattab (may Allah be pleased with him) said: \"The Messenger of Allah said: 'Actions are only done with intentions, and every man shall have what he intended. Thus he whose emigration was for Allah and His Messenger, his emigration was for Allah and His Messenger, and he whose emigration was to achieve some worldly benefit or to take some woman in marriage, his emigration was for that which he intended.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.48373422026634216,
+          "metadata": {
+            "chain_indx": "18",
+            "chapter": "Prayers (Salat) - كتاب الصلاة",
+            "chapter_no": "8",
+            "hadith_id": "476",
+            "hadith_no": "485",
+            "source": "Sahih Bukhari"
+          },
+          "text": "See translation for hadith 484 above",
+          "type": "hadith"
+        },
+        {
+          "distance": 0.48373422026634216,
+          "metadata": {
+            "chain_indx": "18",
+            "chapter": "Prayers (Salat) - كتاب الصلاة",
+            "chapter_no": "8",
+            "hadith_id": "477",
+            "hadith_no": "486",
+            "source": "Sahih Bukhari"
+          },
+          "text": "See translation for hadith 484 above",
+          "type": "hadith"
+        }
+      ],
+      "route": "hadith",
+      "success": true
+    }
+  },
+  {
+    "test_id": "I16",
+    "request": {
+      "question": "zxqv-9841 hexadecimal compiler register allocation benchmark",
+      "source": "both",
+      "top_k": 5
+    },
+    "http_status": 200,
+    "latency_ms": 81.478,
+    "response": {
+      "answer": "### 1. Sunan Abi Da'ud — Hadith 560\n\n**Chapter:** Prayer (Kitab Al-Salat) - كتاب الصلاة\n\nNarrated AbuSa'id al-Khudri: Prayer in congregation is equivalent to twenty-five prayers (offered alone). If he prays in a jungle, and performs its bowing and prostrations perfectly, it becomes equivalent to fifty prayers (in respect of reward).Abu Dawud said: 'Abd al-Walid b. Ziyad narrated in his version of this tradition: \"Prayer said by a single person in a jungle is more excellent by multiplied degrees than prayer said in congregation.\"\n\n---\n\n### 2. Sahih Muslim — Hadith 6985\n\n**Chapter:** The Book Pertaining to the Remembrance of Allah; Supplication; Repentance and Seeking Forgiveness - كتاب الذكر والدعاء والتوبة والاستغفار\n\nAbu Huraira reported Allah's Messenger (may peace be upon him) as saying: There are ninety-nine names of Allah; he who commits them to memory would get into Paradise. Verily, Allah is Odd (He is one, and it is an odd number) and He loves odd number. And in the narration of Ibn 'Umar (the words are):\" He who enumerated them.\"\n\n---\n\n### 3. Quran — The Reality (69:32)\n\nQuran\n\nSurah: The Reality\nSurah Number: 69\nAyah: 32\n\nVerse:\nAnd then insert him in a chain whereof the length is seventy cubits.\n\nTafsir:\nthen in a chain whose length is seventy cubits — each cubit being that of an angel’s forearm — insert him after admitting him into the Fire the fā’ of fa’slukūhu does not prevent the verb from being semantically connected to the preceding adverbial clause.",
+      "answer_sources": [
+        {
+          "distance": 1.186553716659546,
+          "metadata": {
+            "chain_indx": "31167, 20354, 11206, 38",
+            "chapter": "Prayer (Kitab Al-Salat) - كتاب الصلاة",
+            "chapter_no": "2",
+            "hadith_id": "20560",
+            "hadith_no": "560",
+            "source": "Sunan Abi Da'ud"
+          },
+          "text": "Narrated AbuSa'id al-Khudri: Prayer in congregation is equivalent to twenty-five prayers (offered alone). If he prays in a jungle, and performs its bowing and prostrations perfectly, it becomes equivalent to fifty prayers (in respect of reward).Abu Dawud said: 'Abd al-Walid b. Ziyad narrated in his version of this tradition: \"Prayer said by a single person in a jungle is more excellent by multiplied degrees than prayer said in congregation.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 1.1969354152679443,
+          "metadata": {
+            "chain_indx": "30263, 30022, 30421, 20005, 11061, 11197, 13",
+            "chapter": "The Book Pertaining to the Remembrance of Allah; Supplication; Repentance and Seeking Forgiveness - كتاب الذكر والدعاء والتوبة والاستغفار",
+            "chapter_no": "49",
+            "hadith_id": "16882",
+            "hadith_no": "6985",
+            "source": "Sahih Muslim"
+          },
+          "text": "Abu Huraira reported Allah's Messenger (may peace be upon him) as saying: There are ninety-nine names of Allah; he who commits them to memory would get into Paradise. Verily, Allah is Odd (He is one, and it is an odd number) and He loves odd number. And in the narration of Ibn 'Umar (the words are):\" He who enumerated them.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 1.2096506357192993,
+          "metadata": {
+            "ayah": "32",
+            "surah": "69",
+            "surah_name": "The Reality",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Reality\nSurah Number: 69\nAyah: 32\n\nVerse:\nAnd then insert him in a chain whereof the length is seventy cubits.\n\nTafsir:\nthen in a chain whose length is seventy cubits — each cubit being that of an angel’s forearm — insert him after admitting him into the Fire the fā’ of fa’slukūhu does not prevent the verb from being semantically connected to the preceding adverbial clause.",
+          "type": "quran"
+        }
+      ],
+      "count": 10,
+      "engine": "retrieval_only",
+      "generation_enabled": false,
+      "hadith_count": 5,
+      "question": "zxqv-9841 hexadecimal compiler register allocation benchmark",
+      "quran_count": 5,
+      "retrieved": [
+        {
+          "distance": 1.186553716659546,
+          "metadata": {
+            "chain_indx": "31167, 20354, 11206, 38",
+            "chapter": "Prayer (Kitab Al-Salat) - كتاب الصلاة",
+            "chapter_no": "2",
+            "hadith_id": "20560",
+            "hadith_no": "560",
+            "source": "Sunan Abi Da'ud"
+          },
+          "text": "Narrated AbuSa'id al-Khudri: Prayer in congregation is equivalent to twenty-five prayers (offered alone). If he prays in a jungle, and performs its bowing and prostrations perfectly, it becomes equivalent to fifty prayers (in respect of reward).Abu Dawud said: 'Abd al-Walid b. Ziyad narrated in his version of this tradition: \"Prayer said by a single person in a jungle is more excellent by multiplied degrees than prayer said in congregation.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 1.1969354152679443,
+          "metadata": {
+            "chain_indx": "30263, 30022, 30421, 20005, 11061, 11197, 13",
+            "chapter": "The Book Pertaining to the Remembrance of Allah; Supplication; Repentance and Seeking Forgiveness - كتاب الذكر والدعاء والتوبة والاستغفار",
+            "chapter_no": "49",
+            "hadith_id": "16882",
+            "hadith_no": "6985",
+            "source": "Sahih Muslim"
+          },
+          "text": "Abu Huraira reported Allah's Messenger (may peace be upon him) as saying: There are ninety-nine names of Allah; he who commits them to memory would get into Paradise. Verily, Allah is Odd (He is one, and it is an odd number) and He loves odd number. And in the narration of Ibn 'Umar (the words are):\" He who enumerated them.\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 1.2096506357192993,
+          "metadata": {
+            "ayah": "32",
+            "surah": "69",
+            "surah_name": "The Reality",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Reality\nSurah Number: 69\nAyah: 32\n\nVerse:\nAnd then insert him in a chain whereof the length is seventy cubits.\n\nTafsir:\nthen in a chain whose length is seventy cubits — each cubit being that of an angel’s forearm — insert him after admitting him into the Fire the fā’ of fa’slukūhu does not prevent the verb from being semantically connected to the preceding adverbial clause.",
+          "type": "quran"
+        },
+        {
+          "distance": 1.2228776216506958,
+          "metadata": {
+            "chain_indx": "",
+            "chapter": "The Book of Purification - كتاب الطهارة",
+            "chapter_no": "1",
+            "hadith_id": "40209",
+            "hadith_no": "209",
+            "source": "Sunan an-Nasa'i"
+          },
+          "text": "(Another chain)",
+          "type": "hadith"
+        },
+        {
+          "distance": 1.2332682609558105,
+          "metadata": {
+            "chain_indx": "20024, 11013, 11206, 33",
+            "chapter": "The Book of Qiyam Al-Lail (The Night Prayer) and Voluntary Prayers During the Day - كتاب قيام الليل وتطوع النهار",
+            "chapter_no": "20",
+            "hadith_id": "41721",
+            "hadith_no": "1711",
+            "source": "Sunan an-Nasa'i"
+          },
+          "text": "Al-Awza'I said: \"Az-Zuhri narrated to me, he said: 'Ata bin Yazid, from Abu Ayyub:The Messenger of Allah (ﷺ) said: 'Witr is a duty, and whoever wants to pray witr with seven (rak'ahs), let him do so; whoever wants to pray witr with five, let him do so, whoever wants to pray witr with three, let him do so; and whoever wants to pray witr with one, let him do so.'\"",
+          "type": "hadith"
+        },
+        {
+          "distance": 1.2343915700912476,
+          "metadata": {
+            "ayah": "49",
+            "surah": "54",
+            "surah_name": "The Moon",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Moon\nSurah Number: 54\nAyah: 49\n\nVerse:\nLo! We have created every thing by measure.\n\nTafsir:\nTruly everything read inna kulla shay’in is in the accusative as a dependent clause because of a verb governing it have We created in a measure by ordainment bi-qadarin ‘in a measure’ is a circumstantial qualifier referring to kulla ‘every’ in other words ‘already predetermined’; a variant reading for kulla has nominative kullu as the subject the predicate of which is khalaqnāhu ‘We have created’.",
+          "type": "quran"
+        },
+        {
+          "distance": 1.2353109121322632,
+          "metadata": {
+            "ayah": "57",
+            "surah": "16",
+            "surah_name": "The Bee",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Bee\nSurah Number: 16\nAyah: 57\n\nVerse:\nAnd they assign unto Allah daughters - Be He Glorified! - and unto themselves what they desire;\n\nTafsir:\nAnd they assign to God daughters by claiming that the angels are the daughters of God — Be He glorified! — a declaration that He is exalted above that which they claim — while they will have what they desire namely sons the status of this sentence is either independent nominative or that of an accusative object of the verb yaj‘alūna ‘they assign’. The meaning is that to Him they assign daughters to whom they are averse when in any case He is exalted beyond having offspring while to themselves they assign sons of their own choosing so that the best is theirs exclusively — like where God says Now ask them are daughters to be for your Lord while sons are to be for them? Q. 37149.",
+          "type": "quran"
+        },
+        {
+          "distance": 1.237393856048584,
+          "metadata": {
+            "chain_indx": "30330, 20428, 11061, 11197, 13",
+            "chapter": "Conditions - كتاب الشروط",
+            "chapter_no": "54",
+            "hadith_id": "2628",
+            "hadith_no": "2736",
+            "source": "Sahih Bukhari"
+          },
+          "text": "Narrated Abu Huraira: Allah's Apostle said, \"Allah has ninety-nine names, i.e. one-hundred minus one, and whoever knows them will go to Paradise.\" (Please see Hadith No. 419 Vol. 8)",
+          "type": "hadith"
+        },
+        {
+          "distance": 1.2439768314361572,
+          "metadata": {
+            "ayah": "40",
+            "surah": "4",
+            "surah_name": "Women",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: Women\nSurah Number: 4\nAyah: 40\n\nVerse:\nLo! Allah wrongeth not even of the weight of an ant; and if there is a good deed, He will double it and will give (the doer) from His presence an immense reward.\n\nTafsir:\nSurely God shall not wrong anyone so much as the weight of an atom the weight of the smallest ant by diminishing thereby a person’s good deeds or increase thereby his evil deeds; and if it the atom be a good deed in taku hasanatan ‘if it be a good deed’ is also read in taku hasanatun in which case the kāna construction is syntactically complete from a believer He will double it yudā‘ifuhā also read yuda‘‘ifuhā from ten times up to more than seven hundred times and give from Himself in addition to the doubling a great wage that no one can estimate.",
+          "type": "quran"
+        },
+        {
+          "distance": 1.252979040145874,
+          "metadata": {
+            "ayah": "21",
+            "surah": "53",
+            "surah_name": "The Star",
+            "type": "quran"
+          },
+          "text": "Quran\n\nSurah: The Star\nSurah Number: 53\nAyah: 21\n\nVerse:\nAre yours the males and His the females ?\n\nTafsir:\nAre you to have males and He females?",
+          "type": "quran"
+        }
+      ],
+      "route": "both",
+      "success": true
+    }
+  }
+]

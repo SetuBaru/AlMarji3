@@ -1,0 +1,53 @@
+ChromaDB version: 1.5.9
+
+============================================================
+Collection: quran_tafseer_en
+Collection ID: f19f2131-e357-448b-b3a5-ca95b5d0e999
+Document count: 6236
+
+Metadata:
+{
+    "description": "English Quran with Tafsir",
+    "embedding_model": "mxbai-embed-large"
+}
+
+Index configuration:
+{
+    "hnsw": {
+        "space": "l2",
+        "ef_construction": 100,
+        "ef_search": 100,
+        "max_neighbors": 16,
+        "resize_factor": 1.2,
+        "sync_threshold": 1000
+    },
+    "spann": null,
+    "embedding_function": "<chromadb.api.types.DefaultEmbeddingFunction object at 0x106e93090>"
+}
+Embedding dimensions: 1024
+
+============================================================
+Collection: hadith_en
+Collection ID: 36da7b3c-d8c8-44e9-a1d0-dad2ed7f564b
+Document count: 33588
+
+Metadata:
+{
+    "embedding_model": "mxbai-embed-large",
+    "description": "English Hadith RAG collection"
+}
+
+Index configuration:
+{
+    "hnsw": {
+        "space": "l2",
+        "ef_construction": 100,
+        "ef_search": 100,
+        "max_neighbors": 16,
+        "resize_factor": 1.2,
+        "sync_threshold": 1000
+    },
+    "spann": null,
+    "embedding_function": "<chromadb.api.types.DefaultEmbeddingFunction object at 0x10845a210>"
+}
+Embedding dimensions: 1024

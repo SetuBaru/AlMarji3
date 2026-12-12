@@ -1,0 +1,971 @@
+=== SOFTWARE ENVIRONMENT ===
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+Python 3.11.13
+ollama version is 0.32.6
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.3
+aiosignal==1.4.0
+annotated-doc==0.0.5
+annotated-types==0.8.0
+anyio==4.15.1
+attrs==26.1.0
+bcrypt==5.0.0
+blinker==1.9.0
+build==1.6.1
+certifi==2026.7.22
+charset-normalizer==3.5.1
+chromadb==1.5.9
+click==8.5.0
+coloredlogs==15.0.1
+durationpy==0.11
+et_xmlfile==2.0.0
+filelock==4.0.3
+Flask==3.1.3
+flask-cors==6.0.5
+flatbuffers==25.12.19
+frozenlist==1.8.0
+fsspec==2026.9.0
+googleapis-common-protos==1.75.4
+grpcio==1.84.0
+h11==0.16.0
+hf-xet==1.6.0
+httpcore==1.0.9
+httptools==0.8.0
+httpx==0.28.1
+huggingface_hub==1.33.0
+humanfriendly==10.0
+idna==3.20
+importlib_resources==7.1.0
+itsdangerous==2.2.0
+Jinja2==3.1.6
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+kubernetes==36.0.3
+markdown-it-py==4.2.0
+MarkupSafe==3.0.3
+mdurl==0.1.2
+mmh3==5.3.0
+mpmath==1.3.0
+multidict==6.9.1
+numpy==2.4.6
+oauthlib==3.3.1
+ollama==0.6.2
+onnxruntime==1.23.2
+openpyxl==3.1.5
+opentelemetry-api==1.45.0
+opentelemetry-exporter-otlp-common==0.66b0
+opentelemetry-exporter-otlp-proto-common==1.45.0
+opentelemetry-exporter-otlp-proto-grpc==1.45.0
+opentelemetry-proto==1.45.0
+opentelemetry-sdk==1.45.0
+opentelemetry-semantic-conventions==0.66b0
+orjson==3.12.0
+overrides==7.7.0
+packaging==26.3
+pandas==3.0.6
+propcache==0.5.4
+protobuf==7.36.2
+pybase64==1.5.0
+pydantic==2.13.5
+pydantic-settings==2.15.0
+pydantic_core==2.46.5
+Pygments==2.21.0
+pymupdf==1.28.2
+PyPika==0.51.1
+pyproject_hooks==1.3.3
+python-dateutil==2.9.0.post0
+python-dotenv==1.2.3
+PyYAML==6.0.3
+referencing==0.37.0
+requests==2.34.2
+requests-oauthlib==2.0.0
+rich==15.0.0
+rpds-py==2026.6.3
+shellingham==1.5.4
+six==1.17.0
+sympy==1.14.0
+tenacity==9.1.4
+tokenizers==0.23.2
+tqdm==4.70.1
+typer==0.27.2
+typing-inspection==0.4.4
+typing_extensions==4.16.0
+urllib3==2.8.0
+uvicorn==0.54.0
+uvloop==0.22.1
+watchfiles==1.3.0
+websocket-client==1.9.2
+websockets==17.1
+Werkzeug==3.1.8
+yarl==1.25.1
+=== EMBEDDING MODEL ===
+  Model
+    architecture        bert    
+    parameters          334M    
+    context length      512     
+    embedding length    1024    
+    quantization        F16     
+
+  Capabilities
+    embedding    
+
+  Parameters
+    num_ctx    512    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+=== MODEL DIGEST ===
+{
+    "models": [
+        {
+            "name": "llama3.2:3b",
+            "model": "llama3.2:3b",
+            "modified_at": "2026-10-12T11:20:03.968869339+03:00",
+            "size": 2019393189,
+            "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "3.2B",
+                "quantization_level": "Q4_K_M",
+                "context_length": 131072,
+                "embedding_length": 3072
+            },
+            "capabilities": [
+                "completion",
+                "tools"
+            ]
+        },
+        {
+            "name": "mxbai-embed-large:latest",
+            "model": "mxbai-embed-large:latest",
+            "modified_at": "2026-09-25T20:43:23.226706118+03:00",
+            "size": 669615493,
+            "digest": "468836162de7f81e041c43663fedbbba921dcea9b9fefea135685a39b2d83dd8",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "bert",
+                "families": [
+                    "bert"
+                ],
+                "parameter_size": "334M",
+                "quantization_level": "F16",
+                "context_length": 512,
+                "embedding_length": 1024
+            },
+            "capabilities": [
+                "embedding"
+            ]
+        },
+        {
+            "name": "qwen3.5:4b",
+            "model": "qwen3.5:4b",
+            "modified_at": "2026-09-25T20:33:01.43073302+03:00",
+            "size": 3389983735,
+            "digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "qwen35",
+                "families": [
+                    "qwen35"
+                ],
+                "parameter_size": "4.7B",
+                "quantization_level": "Q4_K_M",
+                "context_length": 262144,
+                "embedding_length": 2560
+            },
+            "capabilities": [
+                "vision",
+                "completion",
+                "tools",
+                "thinking"
+            ]
+        },
+        {
+            "name": "qwen2.5:7b",
+            "model": "qwen2.5:7b",
+            "modified_at": "2026-07-07T18:43:11.367352033+03:00",
+            "size": 4683087332,
+            "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "qwen2",
+                "families": [
+                    "qwen2"
+                ],
+                "parameter_size": "7.6B",
+                "quantization_level": "Q4_K_M",
+                "context_length": 32768,
+                "embedding_length": 3584
+            },
+            "capabilities": [
+                "completion",
+                "tools"
+            ]
+        },
+        {
+            "name": "yasserrmd/Yehia-7B-preview:latest",
+            "model": "yasserrmd/Yehia-7B-preview:latest",
+            "modified_at": "2025-04-12T23:13:37.965281853+02:00",
+            "size": 4263194522,
+            "digest": "47076f2994b101845c52a2b4443dc37fbcdd53e322777d6e182e8491f6313c57",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "unknown",
+                "context_length": 4096,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "llama3.2:latest",
+            "model": "llama3.2:latest",
+            "modified_at": "2024-09-27T06:47:58.949076554+03:00",
+            "size": 2019393189,
+            "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "3.2B",
+                "quantization_level": "Q4_K_M",
+                "context_length": 131072,
+                "embedding_length": 3072
+            },
+            "capabilities": [
+                "completion",
+                "tools"
+            ]
+        },
+        {
+            "name": "llama3.1:latest",
+            "model": "llama3.1:latest",
+            "modified_at": "2024-09-21T12:22:42.232750153+03:00",
+            "size": 4661230766,
+            "digest": "42182419e9508c30c4b1fe55015f06b65f4ca4b9e28a744be55008d21998a093",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "8.0B",
+                "quantization_level": "Q4_0",
+                "context_length": 131072,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion",
+                "tools"
+            ]
+        },
+        {
+            "name": "zeffmuks/universal-ner:latest",
+            "model": "zeffmuks/universal-ner:latest",
+            "modified_at": "2024-09-14T15:54:19.943576092+03:00",
+            "size": 4238749973,
+            "digest": "21d93ae73fcd20600f6741f99caaa05c360f25769b447dafa5f0a9d021320e2b",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_1",
+                "context_length": 2048,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "nuextract:latest",
+            "model": "nuextract:latest",
+            "modified_at": "2024-09-14T14:18:08.37528231+03:00",
+            "size": 2176188345,
+            "digest": "233ce1dee972b5f9fe5a874e8f6d14da3d8429a672ee7f0c364df38aa322d229",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "phi3",
+                "families": [
+                    "phi3"
+                ],
+                "parameter_size": "3.8B",
+                "quantization_level": "Q4_0",
+                "context_length": 4096,
+                "embedding_length": 3072
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "llama3:instruct",
+            "model": "llama3:instruct",
+            "modified_at": "2024-09-14T14:04:26.893240422+03:00",
+            "size": 4661224676,
+            "digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "8.0B",
+                "quantization_level": "Q4_0",
+                "context_length": 8192,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "salmatrafi/acegpt:7b",
+            "model": "salmatrafi/acegpt:7b",
+            "modified_at": "2024-08-30T16:23:26.725688695+03:00",
+            "size": 3825807663,
+            "digest": "3196eaf2a9a46c5ce0a1cbf8f4365c5c481f1d4a7e082098bf030410fa447e6f",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 2048,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "nomic-embed-text:latest",
+            "model": "nomic-embed-text:latest",
+            "modified_at": "2024-08-30T09:32:20.573668281+03:00",
+            "size": 274302450,
+            "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "nomic-bert",
+                "families": [
+                    "nomic-bert"
+                ],
+                "parameter_size": "137M",
+                "quantization_level": "F16",
+                "context_length": 2048,
+                "embedding_length": 768
+            },
+            "capabilities": [
+                "embedding"
+            ]
+        },
+        {
+            "name": "phi3.5:latest",
+            "model": "phi3.5:latest",
+            "modified_at": "2024-08-30T03:28:10.939349638+03:00",
+            "size": 2176178783,
+            "digest": "3b387c8dd9b7cc36c0fdfb74f3eeca6e55644c353b82696242ee2a8d11deb0b9",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "phi3",
+                "families": [
+                    "phi3"
+                ],
+                "parameter_size": "3.8B",
+                "quantization_level": "Q4_0",
+                "context_length": 131072,
+                "embedding_length": 3072
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "llama3:latest",
+            "model": "llama3:latest",
+            "modified_at": "2024-04-30T22:05:21.666565545+03:00",
+            "size": 4661224578,
+            "digest": "a6990ed6be412c6a217614b0ec8e9cd6800a743d5dd7e1d7fbe9df09e61d5615",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "8B",
+                "quantization_level": "Q4_0",
+                "context_length": 8192,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "phi3:latest",
+            "model": "phi3:latest",
+            "modified_at": "2024-04-30T17:22:40.018009731+03:00",
+            "size": 2318920898,
+            "digest": "a2c89ceaed85371d0b8a51b5cc70ff054acc37465ea25e72e1612fe28bce7ad9",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "4B",
+                "quantization_level": "Q4_K_M",
+                "context_length": 4096,
+                "embedding_length": 3072
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "dave:latest",
+            "model": "dave:latest",
+            "modified_at": "2024-03-31T01:11:54.048798958+02:00",
+            "size": 3826794017,
+            "digest": "4fb35793519a033db6f809dfcff9b2080bad5f080d2616faa74ffa7d53f79498",
+            "details": {
+                "parent_model": "llama2:latest",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 4096,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "rick-law:latest",
+            "model": "rick-law:latest",
+            "modified_at": "2024-03-30T23:54:35.716708317+02:00",
+            "size": 4109870709,
+            "digest": "f22fafc41b50c448642ba2da7533c3ed849b2c966ba3a5f82205d6a552eb2d9e",
+            "details": {
+                "parent_model": "dolphin-mistral:latest",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 32768,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "jude-law:latest",
+            "model": "jude-law:latest",
+            "modified_at": "2024-03-26T05:17:27.446232628+02:00",
+            "size": 4109871895,
+            "digest": "de66345a7299ac48f1d2a3fbf7570ae19ad733762cc84a3b07e8c7c2488f08d3",
+            "details": {
+                "parent_model": "dolphin-mistral:latest",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 32768,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "khalid-it:latest",
+            "model": "khalid-it:latest",
+            "modified_at": "2024-03-26T05:14:55.192080769+02:00",
+            "size": 4109872374,
+            "digest": "06f776648e66d4287503a6d465a315ad5cfe35140d16b031d41aa69fe83707bf",
+            "details": {
+                "parent_model": "dolphin-mistral:latest",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 32768,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "sigmundfrued:latest",
+            "model": "sigmundfrued:latest",
+            "modified_at": "2024-03-26T05:06:06.309468813+02:00",
+            "size": 4109872341,
+            "digest": "8980c73c5bf8a11bfe0fc9aee38c09f8088c81df621f04034d88f677744ad3d1",
+            "details": {
+                "parent_model": "dolphin-mistral:latest",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 32768,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "terminal:latest",
+            "model": "terminal:latest",
+            "modified_at": "2024-03-26T04:59:07.438010511+02:00",
+            "size": 3826794032,
+            "digest": "3176aecfe4be77404c999da376633ae6351fb7331b257c57972601c225540034",
+            "details": {
+                "parent_model": "llama2:latest",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 4096,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "emilio-devops:latest",
+            "model": "emilio-devops:latest",
+            "modified_at": "2024-03-26T04:57:05.540906114+02:00",
+            "size": 3825810264,
+            "digest": "0a2585279d91127ec64d3092ac1c0adfa0a2c846d8165b03c5f34960957b9630",
+            "details": {
+                "parent_model": "yarn-llama2:latest",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 65536,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "yohannsec:latest",
+            "model": "yohannsec:latest",
+            "modified_at": "2024-03-26T04:53:57.181546546+02:00",
+            "size": 4109867062,
+            "digest": "6bd4a72d149988d650bca5217a0a0b1c1bfd71a8948bbb8264eebe0615046356",
+            "details": {
+                "parent_model": "mistral:latest",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 32768,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "dolphin-mistral:latest",
+            "model": "dolphin-mistral:latest",
+            "modified_at": "2024-03-26T04:44:52.971054272+02:00",
+            "size": 4109870615,
+            "digest": "ecbf896611f5b38fddc717b2e5609956980dc81187031eccc238a2547378862d",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 32768,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "dolphin-phi:latest",
+            "model": "dolphin-phi:latest",
+            "modified_at": "2024-03-26T04:31:10.920981991+02:00",
+            "size": 1602473850,
+            "digest": "c5761fc772409945787240af89a5cce01dd39dc52f1b7b80d080a1163e8dbe10",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "phi2",
+                "families": [
+                    "phi2"
+                ],
+                "parameter_size": "3B",
+                "quantization_level": "Q4_0",
+                "context_length": 2048,
+                "embedding_length": 2560
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "study-buddy:latest",
+            "model": "study-buddy:latest",
+            "modified_at": "2024-03-26T03:55:29.205357933+02:00",
+            "size": 4109865907,
+            "digest": "a7feb4ab9d175a62f8d86d416d7f87549a5159a6797cdefd14af49404ba31d08",
+            "details": {
+                "parent_model": "mistral:latest",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 32768,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "yarn-llama2:latest",
+            "model": "yarn-llama2:latest",
+            "modified_at": "2024-02-28T11:12:59.616526032+02:00",
+            "size": 3825807364,
+            "digest": "75df67be3cee49b982bf25ea82a0fe64b24163bcab496032e1395aaa0f669695",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": null,
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 65536,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "openchat:latest",
+            "model": "openchat:latest",
+            "modified_at": "2024-02-28T09:40:34.352923326+02:00",
+            "size": 4109876386,
+            "digest": "537a4e03b649d93bf57381199a85f412bfc35912e46db197407740230968e71f",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 8192,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "mistral:latest",
+            "model": "mistral:latest",
+            "modified_at": "2024-02-28T08:26:46.273399164+02:00",
+            "size": 4109865159,
+            "digest": "61e88e884507ba5e06c49b40e6226884b2a16e872382c2b44a42f2d119d804a5",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 32768,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "orca-mini:latest",
+            "model": "orca-mini:latest",
+            "modified_at": "2024-02-28T05:30:16.25063191+02:00",
+            "size": 1979947443,
+            "digest": "2dbd9f439647093cf773c325b0b3081a11f1b1426d61dee8b946f8f6555a1755",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": null,
+                "parameter_size": "3B",
+                "quantization_level": "Q4_0",
+                "context_length": 2048,
+                "embedding_length": 3200
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "llava:latest",
+            "model": "llava:latest",
+            "modified_at": "2024-02-28T03:03:33.207489751+02:00",
+            "size": 4733363377,
+            "digest": "8dd30f6b0cb19f555f2c7a7ebda861449ea2cc76bf1f44e262931f45fc81d081",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama",
+                    "clip"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 32768,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion",
+                "vision"
+            ]
+        },
+        {
+            "name": "phi:latest",
+            "model": "phi:latest",
+            "modified_at": "2024-02-28T01:10:09.050629532+02:00",
+            "size": 1602463378,
+            "digest": "e2fd6321a5fe6bb3ac8a4e6f1cf04477fd2dea2924cf53237a995387e152ee9c",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "phi2",
+                "families": [
+                    "phi2"
+                ],
+                "parameter_size": "3B",
+                "quantization_level": "Q4_0",
+                "context_length": 2048,
+                "embedding_length": 2560
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "meditron:latest",
+            "model": "meditron:latest",
+            "modified_at": "2024-02-26T13:06:08.270543674+02:00",
+            "size": 3825808317,
+            "digest": "ad11a6250f543902a2b963367aa86bb60982b12129d6943ed8fd4465854e3133",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": null,
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 2048,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "qwen:7b-chat",
+            "model": "qwen:7b-chat",
+            "modified_at": "2024-02-26T11:31:46.526000325+02:00",
+            "size": 4511914544,
+            "digest": "2091ee8c8d8f27f790c298265b1353da099a276e6c612e3b4864e72f1993cc33",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "qwen2",
+                "families": [
+                    "qwen2"
+                ],
+                "parameter_size": "8B",
+                "quantization_level": "Q4_0",
+                "context_length": 32768,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "llama2:latest",
+            "model": "llama2:latest",
+            "modified_at": "2024-02-26T11:31:06.478214723+02:00",
+            "size": 3826793677,
+            "digest": "78e26419b4469263f75331927a00a0284ef6544c1975b826b15abdaef17bb962",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 4096,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "llama:Lama",
+            "model": "llama:Lama",
+            "modified_at": "2024-02-26T11:24:19.243614454+02:00",
+            "size": 3826807047,
+            "digest": "b0b049e9454d768eba689612610b6a5f707c5f96fad8f971e5c669811d7b40a4",
+            "details": {
+                "parent_model": "llama2:latest",
+                "format": "gguf",
+                "family": "llama",
+                "families": [
+                    "llama"
+                ],
+                "parameter_size": "7B",
+                "quantization_level": "Q4_0",
+                "context_length": 4096,
+                "embedding_length": 4096
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "gemma:7b",
+            "model": "gemma:7b",
+            "modified_at": "2024-02-26T09:51:12.133443622+02:00",
+            "size": 5202317200,
+            "digest": "430ed3535049f562814f612a653457ba9fd390cccc77a94ab88964b8d8fd18a8",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "gemma",
+                "families": [
+                    "gemma"
+                ],
+                "parameter_size": "9B",
+                "quantization_level": "Q4_0",
+                "context_length": 8192,
+                "embedding_length": 3072
+            },
+            "capabilities": [
+                "completion"
+            ]
+        },
+        {
+            "name": "qwen:0.5b",
+            "model": "qwen:0.5b",
+            "modified_at": "2024-02-26T06:47:05.783616389+02:00",
+            "size": 394998579,
+            "digest": "b5dc5e784f2a3ee1582373093acf69a2f4e2ac1710b253a001712b86a61f88bb",
+            "details": {
+                "parent_model": "",
+                "format": "gguf",
+                "family": "qwen2",
+                "families": [
+                    "qwen2"
+                ],
+                "parameter_size": "620M",
+                "quantization_level": "Q4_0",
+                "context_length": 32768,
+                "embedding_length": 1024
+            },
+            "capabilities": [
+                "completion"
+            ]
+        }
+    ]
+}
+=== INFERENCE PROCESSOR ===
+NAME                        ID              SIZE      PROCESSOR    CONTEXT    UNTIL               
+mxbai-embed-large:latest    468836162de7    684 MB    100% CPU     512        21 seconds from now    
+=== GIT COMMIT ===
+be2daa1fa16c5a2ec28bb0ace7be2db04f1eeabc
+?? benchmark_environment.txt

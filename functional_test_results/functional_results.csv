@@ -1,0 +1,33 @@
+id,group,expectation,description,status,detail,elapsed_ms
+U01,unit,contract,Automatic routing: What does the Quran say about patience?,PASS,All assertions satisfied,0.013
+U02,unit,contract,Automatic routing: Hadith about intentions,PASS,All assertions satisfied,0.006
+U03,unit,contract,Automatic routing: Quran and Sunnah on charity,PASS,All assertions satisfied,0.004
+U04,unit,contract,Automatic routing: What does Islam say about hardship?,PASS,All assertions satisfied,0.006
+U05,unit,contract,Single-Hadith request selects one result,PASS,All assertions satisfied,0.005
+U06,unit,contract,Reject cross-reference-only record,PASS,All assertions satisfied,0.004
+U07,unit,contract,Reject incomplete narration,PASS,All assertions satisfied,0.004
+U08,unit,contract,Retain standalone synthetic record,PASS,All assertions satisfied,0.012
+U09,unit,contract,"Combined retrieval, oversampling, filtering and shared embedding",PASS,One query embedding; 15 candidates per collection; 3 valid results each,1.002
+U10,unit,contract,Explicit source overrides automatic routing,PASS,All assertions satisfied,0.589
+U11,unit,contract,Top-K clamped to maximum of 20,PASS,All assertions satisfied,0.588
+U12,unit,contract,Blank question rejected,PASS,All assertions satisfied,0.005
+U13,unit,contract,Invalid source rejected,PASS,All assertions satisfied,0.003
+U14,unit,contract,Empty collection handled without search,PASS,All assertions satisfied,0.519
+U15,unit,desired_behavior,Retain a complete short synthetic narration containing reference terms,FAIL,Expected False; observed True,0.012
+U16,unit,desired_behavior,Respect negation of Hadith source in natural language,FAIL,Expected 'quran'; observed 'hadith',0.009
+I01,integration,contract,Quran-only retrieval,PASS,route=quran; 5 records; 3 exact formatted sources; sorted distances,1103.479
+I02,integration,contract,Hadith-only retrieval,PASS,route=hadith; 5 records; 3 exact formatted sources; sorted distances,69.172
+I03,integration,contract,Combined retrieval,PASS,route=both; 10 records; 3 exact formatted sources; sorted distances,78.203
+I04,integration,contract,Automatic Quran routing,PASS,route=quran; 3 records; 3 exact formatted sources; sorted distances,60.96
+I05,integration,contract,Automatic Hadith routing,PASS,route=hadith; 3 records; 3 exact formatted sources; sorted distances,61.919
+I06,integration,contract,Automatic general routing,PASS,route=both; 6 records; 3 exact formatted sources; sorted distances,70.886
+I07,integration,contract,Explicit source overrides question,PASS,route=hadith; 2 records; 2 exact formatted sources; sorted distances,65.146
+I08,integration,contract,All alias maps to both,PASS,route=both; 4 records; 3 exact formatted sources; sorted distances,64.004
+I09,integration,contract,Lower Top-K bound,PASS,route=quran; 1 records; 1 exact formatted sources; sorted distances,56.735
+I10,integration,contract,Upper Top-K bound,PASS,route=quran; 20 records; 3 exact formatted sources; sorted distances,71.86
+I11,integration,contract,Reject blank query,PASS,HTTP 400 and explicit error,2.559
+I12,integration,contract,Reject invalid source,PASS,HTTP 400 and explicit error,2.149
+I13,integration,contract,Reject invalid Top-K,PASS,HTTP 400 and explicit error,2.049
+I14,integration,contract,Reject missing question,PASS,HTTP 400 and explicit error,1.775
+I15,integration,desired_behavior,Honor singular Hadith request without explicit top_k,FAIL,Expected 1; observed 5,66.933
+I16,integration,desired_behavior,Abstain on deliberately unrelated query,FAIL,No-answer policy desired; observed 10 returned records,81.609

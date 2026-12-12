@@ -1,0 +1,38 @@
+{
+  "timestamp_utc": "2026-12-11T14:45:13.899527+00:00",
+  "api_url": "http://127.0.0.1:8000/api/query",
+  "git_commit": "be2daa1fa16c5a2ec28bb0ace7be2db04f1eeabc",
+  "git_status": "A  functional_verification.py\n?? benchmark_environment.txt\n?? benchmark_index_configuration.txt",
+  "python": "3.11.13",
+  "embedding_model": "mxbai-embed-large",
+  "configured_defaults": {
+    "quran": 3,
+    "hadith": 5
+  },
+  "overall": {
+    "PASS": 28,
+    "FAIL": 4
+  },
+  "by_group": {
+    "unit": {
+      "total": 16,
+      "PASS": 14,
+      "FAIL": 2
+    },
+    "integration": {
+      "total": 16,
+      "PASS": 14,
+      "FAIL": 2
+    }
+  },
+  "by_expectation": {
+    "contract": {
+      "total": 28,
+      "PASS": 28
+    },
+    "desired_behavior": {
+      "total": 4,
+      "FAIL": 4
+    }
+  }
+}
